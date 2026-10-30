@@ -1,0 +1,10 @@
+-r requirements.txt
+gradio
+streamlit
+fastapi
+uvicorn
+plotly
+pillow
+openai
+# Legacy Gemini notebooks import this SDK; migration has not been validated.
+google-generativeai

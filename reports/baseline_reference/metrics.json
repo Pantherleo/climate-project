@@ -1,0 +1,38 @@
+{
+  "train_days": 631,
+  "test_days": 158,
+  "train_start": "2020-11-25",
+  "train_end": "2022-08-18",
+  "test_start": "2022-08-19",
+  "test_end": "2023-01-24",
+  "metrics": {
+    "train_mean": {
+      "mae": 138.78433025018163,
+      "rmse": 176.6601995897219,
+      "r2": -0.05869822715050743
+    },
+    "persistence": {
+      "mae": 109.69200249954137,
+      "rmse": 146.1819396372307,
+      "r2": 0.2750931686208098
+    },
+    "trailing_7_observations": {
+      "mae": 118.03088722252798,
+      "rmse": 148.05857731336312,
+      "r2": 0.25636144857815824
+    }
+  },
+  "dataset": "delhi_aqi.csv",
+  "dataset_sha256": "3591d23de9446e9048ffdcc9e6c0e015fe799d3eac1fb93b740eb5ce4a01f210",
+  "target": "pm2_5",
+  "target_units": "not verified from source metadata",
+  "aggregation": "mean of available observations per calendar day; no imputation",
+  "protocol": "chronological holdout; rolling one-step-ahead on observed days",
+  "train_fraction": 0.8,
+  "data_quality": {
+    "input_rows": 18776,
+    "observed_days": 789,
+    "missing_calendar_days": 2,
+    "days_with_fewer_than_24_rows": 14
+  }
+}

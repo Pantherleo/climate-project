@@ -1,0 +1,22 @@
+# Research environment starting point, inferred from imports; not a tested lockfile.
+# The standard-library baseline and repository audit need no pip packages.
+jupyterlab
+nbformat
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+xgboost
+tensorflow
+prophet
+joblib
+openpyxl
+scikit-optimize
+bayesian-optimization
+requests
+beautifulsoup4
+tqdm
+netCDF4

@@ -1,0 +1,30 @@
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Data and trained weights stay local until redistribution is approved.
+data/raw/*
+!data/raw/README.md
+models/*
+!models/README.md
+saved_models/*
+!saved_models/README.md
+
+# Preserved unrelated coursework, interaction logs, and legacy datasets
+archive/
+*.o
+*.exe
+
+# Generated baseline runs (the reviewed example is tracked separately)
+reports/runs/
+# Predictions include source observations; sharing requires the same data review.
+reports/**/predictions.csv
