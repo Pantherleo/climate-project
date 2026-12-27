@@ -1,5 +1,7 @@
 # Air Quality Forecasting Research
 
+[**Delhi and Aligarh study — start here**](delhi_aligarh/README.md) · Six Jupyter notebooks, the analysis datasets and saved forecasts.
+
 A notebook-led collection of experiments on Indian air quality and pollutant forecasting, with statistical, machine learning, and hybrid time-series approaches.
 
 The collection includes ARIMA/SARIMA, Holt–Winters, Prophet, XGBoost, LSTM and BiLSTM experiments, preprocessing notebooks, and prototype prediction interfaces. An independent, reproducible baseline provides a starting point for reviewing the work.

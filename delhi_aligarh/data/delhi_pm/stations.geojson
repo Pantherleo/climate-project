@@ -1,0 +1,1201 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.11992,
+          28.732528
+        ]
+      },
+      "properties": {
+        "rank": 1,
+        "station_id": "site_1430",
+        "station": "Rohini",
+        "agency": "DPCC",
+        "latitude": 28.732528,
+        "longitude": 77.11992,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 64388,
+        "pm10_hours": 64531,
+        "both_hours": 63941,
+        "both_pct": 97.305,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.190156,
+          28.531346
+        ]
+      },
+      "properties": {
+        "rank": 2,
+        "station_id": "site_1562",
+        "station": "Sri Aurobindo Marg",
+        "agency": "DPCC",
+        "latitude": 28.531346,
+        "longitude": 77.190156,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 64172,
+        "pm10_hours": 64045,
+        "both_hours": 63644,
+        "both_pct": 96.853,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.101981,
+          28.822836
+        ]
+      },
+      "properties": {
+        "rank": 3,
+        "station_id": "site_1426",
+        "station": "Narela",
+        "agency": "DPCC",
+        "latitude": 28.822836,
+        "longitude": 77.101981,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 64018,
+        "pm10_hours": 63728,
+        "both_hours": 63515,
+        "both_pct": 96.657,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.250515,
+          28.56789
+        ]
+      },
+      "properties": {
+        "rank": 4,
+        "station_id": "site_1429",
+        "station": "Nehru Nagar",
+        "agency": "DPCC",
+        "latitude": 28.56789,
+        "longitude": 77.250515,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 64181,
+        "pm10_hours": 64286,
+        "both_hours": 63430,
+        "both_pct": 96.527,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.237738,
+          28.611281
+        ]
+      },
+      "properties": {
+        "rank": 5,
+        "station_id": "site_1425",
+        "station": "Major Dhyan Chand National Stadium",
+        "agency": "DPCC",
+        "latitude": 28.611281,
+        "longitude": 77.237738,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 63990,
+        "pm10_hours": 63626,
+        "both_hours": 63322,
+        "both_pct": 96.363,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.271255,
+          28.530785
+        ]
+      },
+      "properties": {
+        "rank": 6,
+        "station_id": "site_1428",
+        "station": "Okhla Phase-2",
+        "agency": "DPCC",
+        "latitude": 28.530785,
+        "longitude": 77.271255,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 64253,
+        "pm10_hours": 63787,
+        "both_hours": 63305,
+        "both_pct": 96.337,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.26484,
+          28.498571
+        ]
+      },
+      "properties": {
+        "rank": 7,
+        "station_id": "site_1421",
+        "station": "Dr. Karni Singh Shooting Range",
+        "agency": "DPCC",
+        "latitude": 28.498571,
+        "longitude": 77.26484,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 63216,
+        "pm10_hours": 64275,
+        "both_hours": 62761,
+        "both_pct": 95.509,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.287209,
+          28.623763
+        ]
+      },
+      "properties": {
+        "rank": 8,
+        "station_id": "site_1431",
+        "station": "Patparganj",
+        "agency": "DPCC",
+        "latitude": 28.623763,
+        "longitude": 77.287209,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 63778,
+        "pm10_hours": 63478,
+        "both_hours": 62688,
+        "both_pct": 95.398,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.15301,
+          28.815329
+        ]
+      },
+      "properties": {
+        "rank": 9,
+        "station_id": "site_5024",
+        "station": "Alipur",
+        "agency": "DPCC",
+        "latitude": 28.815329,
+        "longitude": 77.15301,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 63048,
+        "pm10_hours": 62881,
+        "both_hours": 62536,
+        "both_pct": 95.167,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.076574,
+          28.684678
+        ]
+      },
+      "properties": {
+        "rank": 10,
+        "station_id": "site_1561",
+        "station": "Mundka",
+        "agency": "DPCC",
+        "latitude": 28.684678,
+        "longitude": 77.076574,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 63481,
+        "pm10_hours": 62752,
+        "both_hours": 62480,
+        "both_pct": 95.082,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.051074,
+          28.7762
+        ]
+      },
+      "properties": {
+        "rank": 11,
+        "station_id": "site_1560",
+        "station": "Bawana",
+        "agency": "DPCC",
+        "latitude": 28.7762,
+        "longitude": 77.051074,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 63805,
+        "pm10_hours": 63088,
+        "both_hours": 62421,
+        "both_pct": 94.992,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.249485,
+          28.710508
+        ]
+      },
+      "properties": {
+        "rank": 12,
+        "station_id": "site_1432",
+        "station": "Sonia Vihar",
+        "agency": "DPCC",
+        "latitude": 28.710508,
+        "longitude": 77.249485,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 63231,
+        "pm10_hours": 62735,
+        "both_hours": 62274,
+        "both_pct": 94.768,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.173597,
+          28.636818
+        ]
+      },
+      "properties": {
+        "rank": 13,
+        "station_id": "site_1563",
+        "station": "Pusa",
+        "agency": "DPCC",
+        "latitude": 28.636818,
+        "longitude": 77.173597,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 62824,
+        "pm10_hours": 62550,
+        "both_hours": 62250,
+        "both_pct": 94.732,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.170633,
+          28.73282
+        ]
+      },
+      "properties": {
+        "rank": 14,
+        "station_id": "site_1423",
+        "station": "Jahangirpuri",
+        "agency": "DPCC",
+        "latitude": 28.73282,
+        "longitude": 77.170633,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 63219,
+        "pm10_hours": 63101,
+        "both_hours": 62059,
+        "both_pct": 94.441,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.233829,
+          28.58028
+        ]
+      },
+      "properties": {
+        "rank": 15,
+        "station_id": "site_1424",
+        "station": "Jawaharlal Nehru Stadium",
+        "agency": "DPCC",
+        "latitude": 28.58028,
+        "longitude": 77.233829,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 63304,
+        "pm10_hours": 62338,
+        "both_hours": 61822,
+        "both_pct": 94.08,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.131023,
+          28.674045
+        ]
+      },
+      "properties": {
+        "rank": 16,
+        "station_id": "site_125",
+        "station": "Punjabi Bagh",
+        "agency": "DPCC",
+        "latitude": 28.674045,
+        "longitude": 77.131023,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 62763,
+        "pm10_hours": 62630,
+        "both_hours": 61714,
+        "both_pct": 93.916,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.181665,
+          28.695381
+        ]
+      },
+      "properties": {
+        "rank": 17,
+        "station_id": "site_1420",
+        "station": "Ashok Vihar",
+        "agency": "DPCC",
+        "latitude": 28.695381,
+        "longitude": 77.181665,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 62678,
+        "pm10_hours": 63218,
+        "both_hours": 61675,
+        "both_pct": 93.857,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.31526,
+          28.672342
+        ]
+      },
+      "properties": {
+        "rank": 18,
+        "station_id": "site_1435",
+        "station": "Vivek Vihar",
+        "agency": "DPCC",
+        "latitude": 28.672342,
+        "longitude": 77.31526,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 62933,
+        "pm10_hours": 62010,
+        "both_hours": 61159,
+        "both_pct": 93.071,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.933762,
+          28.570173
+        ]
+      },
+      "properties": {
+        "rank": 19,
+        "station_id": "site_1427",
+        "station": "Najafgarh",
+        "agency": "DPCC",
+        "latitude": 28.570173,
+        "longitude": 76.933762,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 61581,
+        "pm10_hours": 61574,
+        "both_hours": 60913,
+        "both_pct": 92.697,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.165453,
+          28.699793
+        ]
+      },
+      "properties": {
+        "rank": 20,
+        "station_id": "site_1434",
+        "station": "Wazirpur",
+        "agency": "DPCC",
+        "latitude": 28.699793,
+        "longitude": 77.165453,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 63376,
+        "pm10_hours": 61557,
+        "both_hours": 60749,
+        "both_pct": 92.447,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.214261,
+          28.689924
+        ]
+      },
+      "properties": {
+        "rank": 21,
+        "station_id": "site_105",
+        "station": "North Campus DU",
+        "agency": "IITM",
+        "latitude": 28.689924,
+        "longitude": 77.214261,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 61183,
+        "pm10_hours": 60978,
+        "both_hours": 60317,
+        "both_pct": 91.79,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1099364,
+          28.4706914
+        ]
+      },
+      "properties": {
+        "rank": 22,
+        "station_id": "site_108",
+        "station": "Aya Nagar",
+        "agency": "IITM",
+        "latitude": 28.4706914,
+        "longitude": 77.1099364,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 61346,
+        "pm10_hours": 62234,
+        "both_hours": 60281,
+        "both_pct": 91.735,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.201067,
+          28.636429
+        ]
+      },
+      "properties": {
+        "rank": 23,
+        "station_id": "site_122",
+        "station": "Mandir Marg",
+        "agency": "DPCC",
+        "latitude": 28.636429,
+        "longitude": 77.201067,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 60845,
+        "pm10_hours": 61976,
+        "both_hours": 60241,
+        "both_pct": 91.674,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2735737,
+          28.5512005
+        ]
+      },
+      "properties": {
+        "rank": 24,
+        "station_id": "site_103",
+        "station": "CRRI Mathura Road",
+        "agency": "IITM",
+        "latitude": 28.5512005,
+        "longitude": 77.2735737,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 62124,
+        "pm10_hours": 60750,
+        "both_hours": 60012,
+        "both_pct": 91.326,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.186937,
+          28.563262
+        ]
+      },
+      "properties": {
+        "rank": 25,
+        "station_id": "site_124",
+        "station": "R K Puram",
+        "agency": "DPCC",
+        "latitude": 28.563262,
+        "longitude": 77.186937,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 61218,
+        "pm10_hours": 62237,
+        "both_hours": 59855,
+        "both_pct": 91.087,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1180053,
+          28.5627763
+        ]
+      },
+      "properties": {
+        "rank": 26,
+        "station_id": "site_106",
+        "station": "IGI Airport (T3)",
+        "agency": "IITM",
+        "latitude": 28.5627763,
+        "longitude": 77.1180053,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 59680,
+        "pm10_hours": 59868,
+        "both_hours": 59334,
+        "both_pct": 90.294,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2159377,
+          28.5504249
+        ]
+      },
+      "properties": {
+        "rank": 27,
+        "station_id": "site_119",
+        "station": "Sirifort",
+        "agency": "CPCB",
+        "latitude": 28.5504249,
+        "longitude": 77.2159377,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 60074,
+        "pm10_hours": 62504,
+        "both_hours": 59317,
+        "both_pct": 90.268,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.173332,
+          28.63611
+        ]
+      },
+      "properties": {
+        "rank": 28,
+        "station_id": "site_107",
+        "station": "Pusa",
+        "agency": "IITM",
+        "latitude": 28.63611,
+        "longitude": 77.173332,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 00:00:00",
+        "pm25_hours": 58905,
+        "pm10_hours": 59685,
+        "both_hours": 58485,
+        "both_pct": 89.002,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1112615,
+          28.7500499
+        ]
+      },
+      "properties": {
+        "rank": 29,
+        "station_id": "site_118",
+        "station": "DTU",
+        "agency": "CPCB",
+        "latitude": 28.7500499,
+        "longitude": 77.1112615,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 60324,
+        "pm10_hours": 61243,
+        "both_hours": 58412,
+        "both_pct": 88.891,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.315809,
+          28.647622
+        ]
+      },
+      "properties": {
+        "rank": 30,
+        "station_id": "site_301",
+        "station": "Anand Vihar",
+        "agency": "DPCC",
+        "latitude": 28.647622,
+        "longitude": 77.315809,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 60028,
+        "pm10_hours": 59457,
+        "both_hours": 58401,
+        "both_pct": 88.874,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.24106,
+          28.628624
+        ]
+      },
+      "properties": {
+        "rank": 31,
+        "station_id": "site_117",
+        "station": "ITO",
+        "agency": "CPCB",
+        "latitude": 28.628624,
+        "longitude": 77.24106,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 61096,
+        "pm10_hours": 57852,
+        "both_hours": 57309,
+        "both_pct": 87.212,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1473105,
+          28.6514781
+        ]
+      },
+      "properties": {
+        "rank": 32,
+        "station_id": "site_113",
+        "station": "Shadipur",
+        "agency": "CPCB",
+        "latitude": 28.6514781,
+        "longitude": 77.1473105,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 62746,
+        "pm10_hours": 49723,
+        "both_hours": 49128,
+        "both_pct": 74.763,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0325413,
+          28.60909
+        ]
+      },
+      "properties": {
+        "rank": 33,
+        "station_id": "site_115",
+        "station": "NSIT Dwarka",
+        "agency": "CPCB",
+        "latitude": 28.60909,
+        "longitude": 77.0325413,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 63148,
+        "pm10_hours": 49611,
+        "both_hours": 49084,
+        "both_pct": 74.696,
+        "top33": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.3025234,
+          28.6811736
+        ]
+      },
+      "properties": {
+        "rank": 34,
+        "station_id": "site_114",
+        "station": "IHBAS Dilshad Garden",
+        "agency": "CPCB",
+        "latitude": 28.6811736,
+        "longitude": 77.3025234,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 61540,
+        "pm10_hours": 48225,
+        "both_hours": 47678,
+        "both_pct": 72.556,
+        "top33": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2011573,
+          28.7256504
+        ]
+      },
+      "properties": {
+        "rank": 35,
+        "station_id": "site_104",
+        "station": "Burari Crossing",
+        "agency": "IITM",
+        "latitude": 28.7256504,
+        "longitude": 77.2011573,
+        "source": "CPCB archive",
+        "first_any_ist": "2019-01-01 00:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 42664,
+        "pm10_hours": 44004,
+        "both_hours": 41683,
+        "both_pct": 63.433,
+        "top33": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2273074,
+          28.5918245
+        ]
+      },
+      "properties": {
+        "rank": 36,
+        "station_id": "site_5395",
+        "station": "Lodhi Road",
+        "agency": "IITM",
+        "latitude": 28.5918245,
+        "longitude": 77.2273074,
+        "source": "CPCB archive",
+        "first_any_ist": "2020-11-13 14:00:00",
+        "last_any_ist": "2025-12-27 11:00:00",
+        "pm25_hours": 26197,
+        "pm10_hours": 25598,
+        "both_hours": 25418,
+        "both_pct": 38.681,
+        "top33": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0719006,
+          28.5710274
+        ]
+      },
+      "properties": {
+        "rank": 37,
+        "station_id": "site_1422",
+        "station": "Dwarka Sector 8",
+        "agency": "DPCC",
+        "latitude": 28.5710274,
+        "longitude": 77.0719006,
+        "source": "OpenAQ until 2025 / CPCB 2026",
+        "first_any_ist": "2019-01-03 03:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 24069,
+        "pm10_hours": 24085,
+        "both_hours": 23926,
+        "both_pct": 36.41,
+        "top33": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.227234,
+          28.656756
+        ]
+      },
+      "properties": {
+        "rank": 38,
+        "station_id": "oa_11603",
+        "station": "Chandni Chowk",
+        "agency": "IITM",
+        "latitude": 28.656756,
+        "longitude": 77.227234,
+        "source": "OpenAQ",
+        "first_any_ist": "2020-11-13 17:00:00",
+        "last_any_ist": "2026-06-30 22:00:00",
+        "pm25_hours": 13808,
+        "pm10_hours": 13807,
+        "both_hours": 13795,
+        "both_pct": 20.993,
+        "top33": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.191651,
+          28.54246
+        ]
+      },
+      "properties": {
+        "rank": 39,
+        "station_id": "oa_6148686",
+        "station": "IIT Delhi",
+        "agency": "IITM",
+        "latitude": 28.54246,
+        "longitude": 77.191651,
+        "source": "OpenAQ",
+        "first_any_ist": "2025-12-01 17:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 3884,
+        "pm10_hours": 3891,
+        "both_hours": 3883,
+        "both_pct": 5.909,
+        "top33": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.909423,
+          28.594004
+        ]
+      },
+      "properties": {
+        "rank": 40,
+        "station_id": "oa_6254664",
+        "station": "NSUT Jaffarpur",
+        "agency": "DPCC",
+        "latitude": 28.594004,
+        "longitude": 76.909423,
+        "source": "OpenAQ",
+        "first_any_ist": "2026-02-27 22:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 2727,
+        "pm10_hours": 2725,
+        "both_hours": 2725,
+        "both_pct": 4.147,
+        "top33": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.168544,
+          28.540721
+        ]
+      },
+      "properties": {
+        "rank": 41,
+        "station_id": "oa_6254663",
+        "station": "JNU",
+        "agency": "DPCC",
+        "latitude": 28.540721,
+        "longitude": 77.168544,
+        "source": "OpenAQ",
+        "first_any_ist": "2026-02-27 22:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 2711,
+        "pm10_hours": 2710,
+        "both_hours": 2710,
+        "both_pct": 4.124,
+        "top33": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1944633,
+          28.62181
+        ]
+      },
+      "properties": {
+        "rank": 42,
+        "station_id": "oa_6254594",
+        "station": "Talkatora Garden",
+        "agency": "DPCC",
+        "latitude": 28.62181,
+        "longitude": 77.1944633,
+        "source": "OpenAQ",
+        "first_any_ist": "2026-02-27 21:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 2637,
+        "pm10_hours": 2636,
+        "both_hours": 2635,
+        "both_pct": 4.01,
+        "top33": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.271992,
+          28.615828
+        ]
+      },
+      "properties": {
+        "rank": 43,
+        "station_id": "oa_6254665",
+        "station": "Commonwealth Sports Complex",
+        "agency": "DPCC",
+        "latitude": 28.615828,
+        "longitude": 77.271992,
+        "source": "OpenAQ",
+        "first_any_ist": "2026-02-27 22:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 2629,
+        "pm10_hours": 2556,
+        "both_hours": 2556,
+        "both_pct": 3.89,
+        "top33": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1251,
+          28.594169
+        ]
+      },
+      "properties": {
+        "rank": 44,
+        "station_id": "oa_6257818",
+        "station": "Cantonment Area",
+        "agency": "DPCC",
+        "latitude": 28.594169,
+        "longitude": 77.1251,
+        "source": "OpenAQ",
+        "first_any_ist": "2026-03-02 18:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 2678,
+        "pm10_hours": 2354,
+        "both_hours": 2354,
+        "both_pct": 3.582,
+        "top33": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.201159,
+          28.493624
+        ]
+      },
+      "properties": {
+        "rank": 45,
+        "station_id": "oa_6254666",
+        "station": "IGNOU_Maidan Garhi",
+        "agency": "DPCC",
+        "latitude": 28.493624,
+        "longitude": 77.201159,
+        "source": "OpenAQ",
+        "first_any_ist": "2026-02-27 22:00:00",
+        "last_any_ist": "2026-06-30 23:00:00",
+        "pm25_hours": 2182,
+        "pm10_hours": 2182,
+        "both_hours": 2182,
+        "both_pct": 3.321,
+        "top33": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.184,
+          28.57834
+        ]
+      },
+      "properties": {
+        "rank": 46,
+        "station_id": "oa_3409496",
+        "station": "New Moti Bagh",
+        "agency": "MHUA",
+        "latitude": 28.57834,
+        "longitude": 77.184,
+        "source": "OpenAQ",
+        "first_any_ist": "2026-03-10 16:00:00",
+        "last_any_ist": "2026-06-13 14:00:00",
+        "pm25_hours": 2092,
+        "pm10_hours": 0,
+        "both_hours": 0,
+        "both_pct": 0.0,
+        "top33": 0
+      }
+    }
+  ]
+}

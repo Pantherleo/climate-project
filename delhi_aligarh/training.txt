@@ -1,0 +1,9 @@
+-r requirements.txt
+scikit-learn
+xgboost
+statsmodels
+prophet
+torch
+openpyxl
+Pillow
+requests

@@ -1,0 +1,4 @@
+scratch/
+reports/aligarh_cv_safe/runs/
+*.pt
+*.joblib

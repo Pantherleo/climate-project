@@ -1,0 +1,5 @@
+# Guarded Aligarh CV scripts for future use
+
+Use this folder for future fits. The archived aligarh_cv scripts are kept unchanged for reproducibility. Use the existing sibling aligarh_512 data and model definitions. In PowerShell set $env:ALIGARH_RUN to a new identifier using letters, digits, underscores and hyphens. Run nncv.py 0 1 with chess, then basecv.py, calibrate.py, evaluate.py and plots.py with tfenv. These commands are for future training only. Run test_guard.py for a synthetic no-training check.
+
+Each run has a dedicated runs subfolder. Input and code hashes, training sample counts, fold identity, all required model files and prediction CSVs are checked before resuming. Calibration and evaluation verify both families of checkpoints. Incomplete or changed folders require a new run name. Run one writer per fold and stage. Preserve the same software environment, since library versions are not included in the fingerprint. These scripts were compiled and guard tests exercised without running a new fit.

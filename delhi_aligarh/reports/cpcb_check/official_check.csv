@@ -1,0 +1,529 @@
+station_id,station,agency,year,pollutant,expected,absent_timestamp,pairs,different,missing_mismatch,both_blank,mae,rmse,maximum,file,sha256
+site_301,Anand Vihar,DPCC,2019,pm25_ug_m3,8760,0,8408,0,0,352,0.0,0.0,0.0,Raw_Data_2019_site_301_anand_vihar_delhi_dpcc_1Hr.csv,9418e212591f469fd56ab3193f8e571bba7222f0c4518346be0be770ae3cbdd7
+site_301,Anand Vihar,DPCC,2019,pm10_ug_m3,8760,0,8163,0,0,597,0.0,0.0,0.0,Raw_Data_2019_site_301_anand_vihar_delhi_dpcc_1Hr.csv,9418e212591f469fd56ab3193f8e571bba7222f0c4518346be0be770ae3cbdd7
+site_301,Anand Vihar,DPCC,2026,pm25_ug_m3,4344,0,4137,0,0,207,0.0,0.0,0.0,Raw_Data_2026_site_301_anand_vihar_delhi_dpcc_1Hr.csv,6c2610c246c3e8a48b71b61eb99a740466ce74d7c45b3beec3788319338ae84c
+site_301,Anand Vihar,DPCC,2026,pm10_ug_m3,4344,0,4113,0,0,231,0.0,0.0,0.0,Raw_Data_2026_site_301_anand_vihar_delhi_dpcc_1Hr.csv,6c2610c246c3e8a48b71b61eb99a740466ce74d7c45b3beec3788319338ae84c
+site_301,Anand Vihar,DPCC,2025,pm25_ug_m3,8760,0,8144,0,0,616,0.0,0.0,0.0,Raw_Data_2025_site_301_anand_vihar_delhi_dpcc_1Hr.csv,54d3037b3f77db940498e0be92fe705226a243884581e0018cd288ca8ec417f2
+site_301,Anand Vihar,DPCC,2025,pm10_ug_m3,8760,0,8152,0,0,608,0.0,0.0,0.0,Raw_Data_2025_site_301_anand_vihar_delhi_dpcc_1Hr.csv,54d3037b3f77db940498e0be92fe705226a243884581e0018cd288ca8ec417f2
+site_301,Anand Vihar,DPCC,2023,pm25_ug_m3,8760,0,8009,0,0,751,0.0,0.0,0.0,Raw_Data_2023_site_301_anand_vihar_delhi_dpcc_1Hr.csv,3dc15419325fcb0aa65e6fe3ee23539df32372278afca33f0db9eb2ef62ff627
+site_301,Anand Vihar,DPCC,2023,pm10_ug_m3,8760,0,7910,0,0,850,0.0,0.0,0.0,Raw_Data_2023_site_301_anand_vihar_delhi_dpcc_1Hr.csv,3dc15419325fcb0aa65e6fe3ee23539df32372278afca33f0db9eb2ef62ff627
+site_301,Anand Vihar,DPCC,2024,pm25_ug_m3,8784,0,7250,0,0,1534,0.0,0.0,0.0,Raw_Data_2024_site_301_anand_vihar_delhi_dpcc_1Hr.csv,83b841bac3b4e5edc2420e519f5810dc263a783ebc58abdbf37d7306506b01ea
+site_301,Anand Vihar,DPCC,2024,pm10_ug_m3,8784,0,7274,0,0,1510,0.0,0.0,0.0,Raw_Data_2024_site_301_anand_vihar_delhi_dpcc_1Hr.csv,83b841bac3b4e5edc2420e519f5810dc263a783ebc58abdbf37d7306506b01ea
+site_301,Anand Vihar,DPCC,2021,pm25_ug_m3,8760,0,8083,0,0,677,0.0,0.0,0.0,Raw_Data_2021_site_301_anand_vihar_delhi_dpcc_1Hr.csv,3f468ce2c559918b65b27b5ff411bbf2fd0ccbb06ace468c32732d1536b1d279
+site_301,Anand Vihar,DPCC,2021,pm10_ug_m3,8760,0,7939,0,0,821,0.0,0.0,0.0,Raw_Data_2021_site_301_anand_vihar_delhi_dpcc_1Hr.csv,3f468ce2c559918b65b27b5ff411bbf2fd0ccbb06ace468c32732d1536b1d279
+site_301,Anand Vihar,DPCC,2022,pm25_ug_m3,8760,0,8548,0,0,212,0.0,0.0,0.0,Raw_Data_2022_site_301_anand_vihar_delhi_dpcc_1Hr.csv,02cfa050f289fb6733c85bcd6f637698ee3cf63125cf5ca4262e499add8091e9
+site_301,Anand Vihar,DPCC,2022,pm10_ug_m3,8760,0,8522,0,0,238,0.0,0.0,0.0,Raw_Data_2022_site_301_anand_vihar_delhi_dpcc_1Hr.csv,02cfa050f289fb6733c85bcd6f637698ee3cf63125cf5ca4262e499add8091e9
+site_301,Anand Vihar,DPCC,2020,pm25_ug_m3,8784,0,7449,0,0,1335,0.0,0.0,0.0,Raw_Data_2020_site_301_anand_vihar_delhi_dpcc_1Hr.csv,1d939b707b69ae7eac34b487e674119842949362015f04a6845d81c89d288bad
+site_301,Anand Vihar,DPCC,2020,pm10_ug_m3,8784,0,7384,0,0,1400,0.0,0.0,0.0,Raw_Data_2020_site_301_anand_vihar_delhi_dpcc_1Hr.csv,1d939b707b69ae7eac34b487e674119842949362015f04a6845d81c89d288bad
+site_1426,Narela,DPCC,2019,pm25_ug_m3,8760,0,8609,0,0,151,0.0,0.0,0.0,Raw_Data_2019_site_1426_narela_delhi_dpcc_1Hr.csv,b00f5a0fa35c1b0f9f88dfb9bec7b86124844351c4c8d301aeac972f40476e6b
+site_1426,Narela,DPCC,2019,pm10_ug_m3,8760,0,8547,0,0,213,0.0,0.0,0.0,Raw_Data_2019_site_1426_narela_delhi_dpcc_1Hr.csv,b00f5a0fa35c1b0f9f88dfb9bec7b86124844351c4c8d301aeac972f40476e6b
+site_1426,Narela,DPCC,2020,pm25_ug_m3,8784,0,8275,0,0,509,0.0,0.0,0.0,Raw_Data_2020_site_1426_narela_delhi_dpcc_1Hr.csv,04a8dad89fc5b597f4fe8dfdea10c8314c460cfc9508ef4720edcfe48f9865fd
+site_1426,Narela,DPCC,2020,pm10_ug_m3,8784,0,8184,0,0,600,0.0,0.0,0.0,Raw_Data_2020_site_1426_narela_delhi_dpcc_1Hr.csv,04a8dad89fc5b597f4fe8dfdea10c8314c460cfc9508ef4720edcfe48f9865fd
+site_1426,Narela,DPCC,2021,pm25_ug_m3,8760,0,8488,0,0,272,0.0,0.0,0.0,Raw_Data_2021_site_1426_narela_delhi_dpcc_1Hr.csv,15cda6044295288166a1c6fa5384faf839fc0a15562c6769f08e5dc44c64c83c
+site_1426,Narela,DPCC,2021,pm10_ug_m3,8760,0,8419,0,0,341,0.0,0.0,0.0,Raw_Data_2021_site_1426_narela_delhi_dpcc_1Hr.csv,15cda6044295288166a1c6fa5384faf839fc0a15562c6769f08e5dc44c64c83c
+site_1426,Narela,DPCC,2025,pm25_ug_m3,8760,0,8686,0,0,74,0.0,0.0,0.0,Raw_Data_2025_site_1426_narela_delhi_dpcc_1Hr.csv,f1764e0d1e8de411154f63001f91b49cd6cc1223dd2b758fa5d5ba42422971b1
+site_1426,Narela,DPCC,2025,pm10_ug_m3,8760,0,8660,0,0,100,0.0,0.0,0.0,Raw_Data_2025_site_1426_narela_delhi_dpcc_1Hr.csv,f1764e0d1e8de411154f63001f91b49cd6cc1223dd2b758fa5d5ba42422971b1
+site_1426,Narela,DPCC,2022,pm25_ug_m3,8760,0,8461,0,0,299,0.0,0.0,0.0,Raw_Data_2022_site_1426_narela_delhi_dpcc_1Hr.csv,01a169ddc1c863142f7a421539bb012e855721c8c7fba4fed051bb633a210a2b
+site_1426,Narela,DPCC,2022,pm10_ug_m3,8760,0,8535,0,0,225,0.0,0.0,0.0,Raw_Data_2022_site_1426_narela_delhi_dpcc_1Hr.csv,01a169ddc1c863142f7a421539bb012e855721c8c7fba4fed051bb633a210a2b
+site_1426,Narela,DPCC,2023,pm25_ug_m3,8760,0,8550,0,0,210,0.0,0.0,0.0,Raw_Data_2023_site_1426_narela_delhi_dpcc_1Hr.csv,acd91ff378637831c5925b8c1dcec01d42ec6a255883cd4df1500ca424a6105d
+site_1426,Narela,DPCC,2023,pm10_ug_m3,8760,0,8503,0,0,257,0.0,0.0,0.0,Raw_Data_2023_site_1426_narela_delhi_dpcc_1Hr.csv,acd91ff378637831c5925b8c1dcec01d42ec6a255883cd4df1500ca424a6105d
+site_1426,Narela,DPCC,2024,pm25_ug_m3,8784,0,8664,0,0,120,0.0,0.0,0.0,Raw_Data_2024_site_1426_narela_delhi_dpcc_1Hr.csv,6e56de415e8105c45c1c8994a7072ed79e0dc566c368a5b1bbe128d06a44dc92
+site_1426,Narela,DPCC,2024,pm10_ug_m3,8784,0,8600,0,0,184,0.0,0.0,0.0,Raw_Data_2024_site_1426_narela_delhi_dpcc_1Hr.csv,6e56de415e8105c45c1c8994a7072ed79e0dc566c368a5b1bbe128d06a44dc92
+site_1426,Narela,DPCC,2026,pm25_ug_m3,4344,0,4285,0,0,59,0.0,0.0,0.0,Raw_Data_2026_site_1426_narela_delhi_dpcc_1Hr.csv,5eca9f9ce76277041ee136908d4276d4a8b0a86d7fdc0e80dc702f4f08e08a13
+site_1426,Narela,DPCC,2026,pm10_ug_m3,4344,0,4280,0,0,64,0.0,0.0,0.0,Raw_Data_2026_site_1426_narela_delhi_dpcc_1Hr.csv,5eca9f9ce76277041ee136908d4276d4a8b0a86d7fdc0e80dc702f4f08e08a13
+site_1430,Rohini,DPCC,2019,pm25_ug_m3,8760,0,8636,0,0,124,0.0,0.0,0.0,Raw_Data_2019_site_1430_rohini_delhi_dpcc_1Hr.csv,f939d99d4cf62363f5ac68922f84c55495a97a363990d5a7200a5d6a61bed730
+site_1430,Rohini,DPCC,2019,pm10_ug_m3,8760,0,8599,0,0,161,0.0,0.0,0.0,Raw_Data_2019_site_1430_rohini_delhi_dpcc_1Hr.csv,f939d99d4cf62363f5ac68922f84c55495a97a363990d5a7200a5d6a61bed730
+site_1430,Rohini,DPCC,2020,pm25_ug_m3,8784,0,8455,0,0,329,0.0,0.0,0.0,Raw_Data_2020_site_1430_rohini_delhi_dpcc_1Hr.csv,b472ca8ee7bc16e4c043f11e3201f73cd0ce6f6a4b53a5302e7d70b3be1938a7
+site_1430,Rohini,DPCC,2020,pm10_ug_m3,8784,0,8564,0,0,220,0.0,0.0,0.0,Raw_Data_2020_site_1430_rohini_delhi_dpcc_1Hr.csv,b472ca8ee7bc16e4c043f11e3201f73cd0ce6f6a4b53a5302e7d70b3be1938a7
+site_1430,Rohini,DPCC,2021,pm25_ug_m3,8760,0,8586,0,0,174,0.0,0.0,0.0,Raw_Data_2021_site_1430_rohini_delhi_dpcc_1Hr.csv,bbef1a5e8d59d9dda121d53cbcc2e8e351996c7245398dcd6b37e539fbd41c2d
+site_1430,Rohini,DPCC,2021,pm10_ug_m3,8760,0,8616,0,0,144,0.0,0.0,0.0,Raw_Data_2021_site_1430_rohini_delhi_dpcc_1Hr.csv,bbef1a5e8d59d9dda121d53cbcc2e8e351996c7245398dcd6b37e539fbd41c2d
+site_1430,Rohini,DPCC,2022,pm25_ug_m3,8760,0,8704,0,0,56,0.0,0.0,0.0,Raw_Data_2022_site_1430_rohini_delhi_dpcc_1Hr.csv,dd746f83379382c56167253b88c16689d1fa979fbf12395e6ffef67fde343f67
+site_1430,Rohini,DPCC,2022,pm10_ug_m3,8760,0,8692,0,0,68,0.0,0.0,0.0,Raw_Data_2022_site_1430_rohini_delhi_dpcc_1Hr.csv,dd746f83379382c56167253b88c16689d1fa979fbf12395e6ffef67fde343f67
+site_1430,Rohini,DPCC,2023,pm25_ug_m3,8760,0,8550,0,0,210,0.0,0.0,0.0,Raw_Data_2023_site_1430_rohini_delhi_dpcc_1Hr.csv,acfa28cb53593e9b7a8b24c5c1eb97ab2af40b872c85536201fe8b88fc9891d5
+site_1430,Rohini,DPCC,2023,pm10_ug_m3,8760,0,8521,0,0,239,0.0,0.0,0.0,Raw_Data_2023_site_1430_rohini_delhi_dpcc_1Hr.csv,acfa28cb53593e9b7a8b24c5c1eb97ab2af40b872c85536201fe8b88fc9891d5
+site_1430,Rohini,DPCC,2024,pm25_ug_m3,8784,0,8522,0,0,262,0.0,0.0,0.0,Raw_Data_2024_site_1430_rohini_delhi_dpcc_1Hr.csv,925a3d4cfbe9ec71fd04e5ba6809f018b32b6a8a451f1b87d5ad1e18588235aa
+site_1430,Rohini,DPCC,2024,pm10_ug_m3,8784,0,8656,0,0,128,0.0,0.0,0.0,Raw_Data_2024_site_1430_rohini_delhi_dpcc_1Hr.csv,925a3d4cfbe9ec71fd04e5ba6809f018b32b6a8a451f1b87d5ad1e18588235aa
+site_1430,Rohini,DPCC,2025,pm25_ug_m3,8760,0,8636,0,0,124,0.0,0.0,0.0,Raw_Data_2025_site_1430_rohini_delhi_dpcc_1Hr.csv,8510e9535eb441eb6fa69d24aa96e94ef1025899c45f84fe5836d66f78d2d511
+site_1430,Rohini,DPCC,2025,pm10_ug_m3,8760,0,8596,0,0,164,0.0,0.0,0.0,Raw_Data_2025_site_1430_rohini_delhi_dpcc_1Hr.csv,8510e9535eb441eb6fa69d24aa96e94ef1025899c45f84fe5836d66f78d2d511
+site_1430,Rohini,DPCC,2026,pm25_ug_m3,4344,0,4299,0,0,45,0.0,0.0,0.0,Raw_Data_2026_site_1430_rohini_delhi_dpcc_1Hr.csv,849231b2abefa927661fe4aaee5f317dafe2b274007be866000c74c08a358c92
+site_1430,Rohini,DPCC,2026,pm10_ug_m3,4344,0,4287,0,0,57,0.0,0.0,0.0,Raw_Data_2026_site_1430_rohini_delhi_dpcc_1Hr.csv,849231b2abefa927661fe4aaee5f317dafe2b274007be866000c74c08a358c92
+site_1562,Sri Aurobindo Marg,DPCC,2019,pm25_ug_m3,8760,0,8668,0,0,92,0.0,0.0,0.0,Raw_Data_2019_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,e22d8e9d4a220232eb8afda35739854f29824ef67ba0e88e99499c211c22d6b7
+site_1562,Sri Aurobindo Marg,DPCC,2019,pm10_ug_m3,8760,0,8666,0,0,94,0.0,0.0,0.0,Raw_Data_2019_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,e22d8e9d4a220232eb8afda35739854f29824ef67ba0e88e99499c211c22d6b7
+site_1562,Sri Aurobindo Marg,DPCC,2020,pm25_ug_m3,8784,0,8630,0,0,154,0.0,0.0,0.0,Raw_Data_2020_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,5bad1d3f7380eeccdee2fb1c5dd3efd3dc4ef5ce88acee86d02dfe7f1143ea81
+site_1562,Sri Aurobindo Marg,DPCC,2020,pm10_ug_m3,8784,0,8617,0,0,167,0.0,0.0,0.0,Raw_Data_2020_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,5bad1d3f7380eeccdee2fb1c5dd3efd3dc4ef5ce88acee86d02dfe7f1143ea81
+site_1562,Sri Aurobindo Marg,DPCC,2021,pm25_ug_m3,8760,0,8536,0,0,224,0.0,0.0,0.0,Raw_Data_2021_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,431984f1a90ecdd0ef4a391c31ff2109a02aeb12e64677f07bf338ef14e62958
+site_1562,Sri Aurobindo Marg,DPCC,2021,pm10_ug_m3,8760,0,8420,0,0,340,0.0,0.0,0.0,Raw_Data_2021_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,431984f1a90ecdd0ef4a391c31ff2109a02aeb12e64677f07bf338ef14e62958
+site_1562,Sri Aurobindo Marg,DPCC,2022,pm25_ug_m3,8760,0,8530,0,0,230,0.0,0.0,0.0,Raw_Data_2022_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,6894d74e1b105bf4016cf86f7b59d4764fdb38d8f88637d73411f680a78c5103
+site_1562,Sri Aurobindo Marg,DPCC,2022,pm10_ug_m3,8760,0,8499,0,0,261,0.0,0.0,0.0,Raw_Data_2022_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,6894d74e1b105bf4016cf86f7b59d4764fdb38d8f88637d73411f680a78c5103
+site_1562,Sri Aurobindo Marg,DPCC,2023,pm25_ug_m3,8760,0,8503,0,0,257,0.0,0.0,0.0,Raw_Data_2023_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,bbdbe581d12bb59c008cae25619b54a4add0e4a87b4d1af24022e1024bfd1810
+site_1562,Sri Aurobindo Marg,DPCC,2023,pm10_ug_m3,8760,0,8476,0,0,284,0.0,0.0,0.0,Raw_Data_2023_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,bbdbe581d12bb59c008cae25619b54a4add0e4a87b4d1af24022e1024bfd1810
+site_1562,Sri Aurobindo Marg,DPCC,2024,pm25_ug_m3,8784,0,8633,0,0,151,0.0,0.0,0.0,Raw_Data_2024_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,b41c057eb2faab59c5beb650389c93f101889fe4473b282db473fac090dcb7a3
+site_1562,Sri Aurobindo Marg,DPCC,2024,pm10_ug_m3,8784,0,8648,0,0,136,0.0,0.0,0.0,Raw_Data_2024_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,b41c057eb2faab59c5beb650389c93f101889fe4473b282db473fac090dcb7a3
+site_1562,Sri Aurobindo Marg,DPCC,2025,pm25_ug_m3,8760,0,8351,0,0,409,0.0,0.0,0.0,Raw_Data_2025_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,d065437a1b277167ad6f6343c9f4e4996fb0d1e37317bafa2b6ea737ad572d84
+site_1562,Sri Aurobindo Marg,DPCC,2025,pm10_ug_m3,8760,0,8421,0,0,339,0.0,0.0,0.0,Raw_Data_2025_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,d065437a1b277167ad6f6343c9f4e4996fb0d1e37317bafa2b6ea737ad572d84
+site_1562,Sri Aurobindo Marg,DPCC,2026,pm25_ug_m3,4344,0,4321,0,0,23,0.0,0.0,0.0,Raw_Data_2026_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,15a3509424f73f225807c2cdd94db5e5e0dc4d3d0c45e917fac38414e879f097
+site_1562,Sri Aurobindo Marg,DPCC,2026,pm10_ug_m3,4344,0,4298,0,0,46,0.0,0.0,0.0,Raw_Data_2026_site_1562_sri_aurobindo_marg_delhi_dpcc_1Hr.csv,15a3509424f73f225807c2cdd94db5e5e0dc4d3d0c45e917fac38414e879f097
+site_1429,Nehru Nagar,DPCC,2019,pm25_ug_m3,8760,0,8684,0,0,76,0.0,0.0,0.0,Raw_Data_2019_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,42f7d1e77212994729c65620fb82a10cf021f5f68ce0248bd1e91bf7701aff42
+site_1429,Nehru Nagar,DPCC,2019,pm10_ug_m3,8760,0,8479,0,0,281,0.0,0.0,0.0,Raw_Data_2019_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,42f7d1e77212994729c65620fb82a10cf021f5f68ce0248bd1e91bf7701aff42
+site_1429,Nehru Nagar,DPCC,2020,pm25_ug_m3,8784,0,8633,0,0,151,0.0,0.0,0.0,Raw_Data_2020_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,d33ca1582659d606248f579845d43d81a31cf2d6e1e688e44c943725ae21e04e
+site_1429,Nehru Nagar,DPCC,2020,pm10_ug_m3,8784,0,8595,0,0,189,0.0,0.0,0.0,Raw_Data_2020_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,d33ca1582659d606248f579845d43d81a31cf2d6e1e688e44c943725ae21e04e
+site_1429,Nehru Nagar,DPCC,2021,pm25_ug_m3,8760,0,8545,0,0,215,0.0,0.0,0.0,Raw_Data_2021_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,d41dfa39d1d5fdeab1ae6d04a2d7ef2632da76a15ca186afcbb52493573a8a00
+site_1429,Nehru Nagar,DPCC,2021,pm10_ug_m3,8760,0,8568,0,0,192,0.0,0.0,0.0,Raw_Data_2021_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,d41dfa39d1d5fdeab1ae6d04a2d7ef2632da76a15ca186afcbb52493573a8a00
+site_1429,Nehru Nagar,DPCC,2022,pm25_ug_m3,8760,0,8614,0,0,146,0.0,0.0,0.0,Raw_Data_2022_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,2f735d79fd4c0f5e480ec7052102f615f8bb06d1841c4bd2b7743b4007f4ebb8
+site_1429,Nehru Nagar,DPCC,2022,pm10_ug_m3,8760,0,8639,0,0,121,0.0,0.0,0.0,Raw_Data_2022_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,2f735d79fd4c0f5e480ec7052102f615f8bb06d1841c4bd2b7743b4007f4ebb8
+site_1429,Nehru Nagar,DPCC,2023,pm25_ug_m3,8760,0,8214,0,0,546,0.0,0.0,0.0,Raw_Data_2023_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,38e0e07a5e4ae832d9caadbf0731711656636ad5c1ca21e12163e032ce18547a
+site_1429,Nehru Nagar,DPCC,2023,pm10_ug_m3,8760,0,8453,0,0,307,0.0,0.0,0.0,Raw_Data_2023_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,38e0e07a5e4ae832d9caadbf0731711656636ad5c1ca21e12163e032ce18547a
+site_1429,Nehru Nagar,DPCC,2024,pm25_ug_m3,8784,0,8583,0,0,201,0.0,0.0,0.0,Raw_Data_2024_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,779d31fdce2a3c4ae29814c84037f503a3f61c3ab2e1fcbe529787f3484d7a1e
+site_1429,Nehru Nagar,DPCC,2024,pm10_ug_m3,8784,0,8667,0,0,117,0.0,0.0,0.0,Raw_Data_2024_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,779d31fdce2a3c4ae29814c84037f503a3f61c3ab2e1fcbe529787f3484d7a1e
+site_1429,Nehru Nagar,DPCC,2025,pm25_ug_m3,8760,0,8642,0,0,118,0.0,0.0,0.0,Raw_Data_2025_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,7c401eb1399d7ccf74fc4ba14c3f9208b6e69618656fd922f63474ccd416e4b9
+site_1429,Nehru Nagar,DPCC,2025,pm10_ug_m3,8760,0,8579,0,0,181,0.0,0.0,0.0,Raw_Data_2025_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,7c401eb1399d7ccf74fc4ba14c3f9208b6e69618656fd922f63474ccd416e4b9
+site_1429,Nehru Nagar,DPCC,2026,pm25_ug_m3,4344,0,4266,0,0,78,0.0,0.0,0.0,Raw_Data_2026_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,66338adf30f55809f39dcb627f7087eb1d460e521e63085819a2e18746e8f561
+site_1429,Nehru Nagar,DPCC,2026,pm10_ug_m3,4344,0,4306,0,0,38,0.0,0.0,0.0,Raw_Data_2026_site_1429_nehru_nagar_delhi_dpcc_1Hr.csv,66338adf30f55809f39dcb627f7087eb1d460e521e63085819a2e18746e8f561
+site_1425,Major Dhyan Chand National Stadium,DPCC,2019,pm25_ug_m3,8760,0,8656,0,0,104,0.0,0.0,0.0,Raw_Data_2019_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,a41ed48ee77374e45cd380f0e5f703295464321a746f20eb87cc61b71fe7c91a
+site_1425,Major Dhyan Chand National Stadium,DPCC,2019,pm10_ug_m3,8760,0,8462,0,0,298,0.0,0.0,0.0,Raw_Data_2019_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,a41ed48ee77374e45cd380f0e5f703295464321a746f20eb87cc61b71fe7c91a
+site_1425,Major Dhyan Chand National Stadium,DPCC,2020,pm25_ug_m3,8784,0,8611,0,0,173,0.0,0.0,0.0,Raw_Data_2020_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,cd88baf67ae8f2b860e5b2b793c8ed6b34e88416518f4ad79e55dbc4e5575d10
+site_1425,Major Dhyan Chand National Stadium,DPCC,2020,pm10_ug_m3,8784,0,8586,0,0,198,0.0,0.0,0.0,Raw_Data_2020_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,cd88baf67ae8f2b860e5b2b793c8ed6b34e88416518f4ad79e55dbc4e5575d10
+site_1425,Major Dhyan Chand National Stadium,DPCC,2021,pm25_ug_m3,8760,0,8648,0,0,112,0.0,0.0,0.0,Raw_Data_2021_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,68c3ec127bf4e0f63eb383f9701ec867dec84791a6d5ede935184f5bb45a50c9
+site_1425,Major Dhyan Chand National Stadium,DPCC,2021,pm10_ug_m3,8760,0,8632,0,0,128,0.0,0.0,0.0,Raw_Data_2021_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,68c3ec127bf4e0f63eb383f9701ec867dec84791a6d5ede935184f5bb45a50c9
+site_1425,Major Dhyan Chand National Stadium,DPCC,2022,pm25_ug_m3,8760,0,8565,0,0,195,0.0,0.0,0.0,Raw_Data_2022_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,48ed7eecc73c95d41f9266c46720271cdf1f82750403e188fc73bbd034049281
+site_1425,Major Dhyan Chand National Stadium,DPCC,2022,pm10_ug_m3,8760,0,8482,0,0,278,0.0,0.0,0.0,Raw_Data_2022_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,48ed7eecc73c95d41f9266c46720271cdf1f82750403e188fc73bbd034049281
+site_1425,Major Dhyan Chand National Stadium,DPCC,2023,pm25_ug_m3,8760,0,8460,0,0,300,0.0,0.0,0.0,Raw_Data_2023_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,8c1db4e02cddc062e4df066e4de10732a049e1a6b27ea7548192898d8a2e8289
+site_1425,Major Dhyan Chand National Stadium,DPCC,2023,pm10_ug_m3,8760,0,8466,0,0,294,0.0,0.0,0.0,Raw_Data_2023_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,8c1db4e02cddc062e4df066e4de10732a049e1a6b27ea7548192898d8a2e8289
+site_1425,Major Dhyan Chand National Stadium,DPCC,2024,pm25_ug_m3,8784,0,8350,0,0,434,0.0,0.0,0.0,Raw_Data_2024_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,791a932ae7ae7c888c78b60c56627482d69d518a21cfd7aeeb738cb238b534df
+site_1425,Major Dhyan Chand National Stadium,DPCC,2024,pm10_ug_m3,8784,0,8356,0,0,428,0.0,0.0,0.0,Raw_Data_2024_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,791a932ae7ae7c888c78b60c56627482d69d518a21cfd7aeeb738cb238b534df
+site_1425,Major Dhyan Chand National Stadium,DPCC,2025,pm25_ug_m3,8760,0,8436,0,0,324,0.0,0.0,0.0,Raw_Data_2025_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,984358193a7a9325bab94b499aba04d29ef15d20811dd4d76f7ad1ebe683d57d
+site_1425,Major Dhyan Chand National Stadium,DPCC,2025,pm10_ug_m3,8760,0,8410,0,0,350,0.0,0.0,0.0,Raw_Data_2025_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,984358193a7a9325bab94b499aba04d29ef15d20811dd4d76f7ad1ebe683d57d
+site_1425,Major Dhyan Chand National Stadium,DPCC,2026,pm25_ug_m3,4344,0,4264,0,0,80,0.0,0.0,0.0,Raw_Data_2026_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,f8e0b4f545e35be5fb4f73e1ba70e182508e0cfaf5d63223cbe3bdc712ed3ef0
+site_1425,Major Dhyan Chand National Stadium,DPCC,2026,pm10_ug_m3,4344,0,4232,0,0,112,0.0,0.0,0.0,Raw_Data_2026_site_1425_major_dhyan_chand_national_stadium_delhi_dpcc_1Hr.csv,f8e0b4f545e35be5fb4f73e1ba70e182508e0cfaf5d63223cbe3bdc712ed3ef0
+site_1428,Okhla Phase-2,DPCC,2019,pm25_ug_m3,8760,0,8524,0,0,236,0.0,0.0,0.0,Raw_Data_2019_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,33820ff708007f83ccdd4e77b01134889d5119ba8e34cd4fd9a767a13e6223f8
+site_1428,Okhla Phase-2,DPCC,2019,pm10_ug_m3,8760,0,8469,0,0,291,0.0,0.0,0.0,Raw_Data_2019_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,33820ff708007f83ccdd4e77b01134889d5119ba8e34cd4fd9a767a13e6223f8
+site_1428,Okhla Phase-2,DPCC,2020,pm25_ug_m3,8784,0,8681,0,0,103,0.0,0.0,0.0,Raw_Data_2020_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,1d88348cb75e4934663b9843d248a5dcd8d364dfaf9d906a800f858be675ad1b
+site_1428,Okhla Phase-2,DPCC,2020,pm10_ug_m3,8784,0,8471,0,0,313,0.0,0.0,0.0,Raw_Data_2020_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,1d88348cb75e4934663b9843d248a5dcd8d364dfaf9d906a800f858be675ad1b
+site_1428,Okhla Phase-2,DPCC,2021,pm25_ug_m3,8760,0,8533,0,0,227,0.0,0.0,0.0,Raw_Data_2021_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,24c5d352cb2901e22d278598fa74edeb12a1296923eb2bc7cfa3fdb5ed58a09d
+site_1428,Okhla Phase-2,DPCC,2021,pm10_ug_m3,8760,0,8523,0,0,237,0.0,0.0,0.0,Raw_Data_2021_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,24c5d352cb2901e22d278598fa74edeb12a1296923eb2bc7cfa3fdb5ed58a09d
+site_1428,Okhla Phase-2,DPCC,2022,pm25_ug_m3,8760,0,8683,0,0,77,0.0,0.0,0.0,Raw_Data_2022_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,5619ec2731be0dccfc474edbeff10491ada5a25e3c066d454c31a6931e81e4e4
+site_1428,Okhla Phase-2,DPCC,2022,pm10_ug_m3,8760,0,8640,0,0,120,0.0,0.0,0.0,Raw_Data_2022_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,5619ec2731be0dccfc474edbeff10491ada5a25e3c066d454c31a6931e81e4e4
+site_1428,Okhla Phase-2,DPCC,2023,pm25_ug_m3,8760,0,8485,0,0,275,0.0,0.0,0.0,Raw_Data_2023_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,f15c49763cbcce5891f2ba6c78316a0ce6c1f4e64dbb3579d9ef56f2b2f2944f
+site_1428,Okhla Phase-2,DPCC,2023,pm10_ug_m3,8760,0,8446,0,0,314,0.0,0.0,0.0,Raw_Data_2023_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,f15c49763cbcce5891f2ba6c78316a0ce6c1f4e64dbb3579d9ef56f2b2f2944f
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2019,pm25_ug_m3,8760,0,8620,0,0,140,0.0,0.0,0.0,Raw_Data_2019_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,bb86e70f3818fba03cc9d5a65117bd60b307b002f27bc176db30bb5e112af157
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2019,pm10_ug_m3,8760,0,8602,0,0,158,0.0,0.0,0.0,Raw_Data_2019_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,bb86e70f3818fba03cc9d5a65117bd60b307b002f27bc176db30bb5e112af157
+site_1428,Okhla Phase-2,DPCC,2024,pm25_ug_m3,8784,0,8681,0,0,103,0.0,0.0,0.0,Raw_Data_2024_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,f641f48910bd72aa9ce3b4ab5281bcb66f0eb7b1bee53c6444f361738db0a7f0
+site_1428,Okhla Phase-2,DPCC,2024,pm10_ug_m3,8784,0,8627,0,0,157,0.0,0.0,0.0,Raw_Data_2024_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,f641f48910bd72aa9ce3b4ab5281bcb66f0eb7b1bee53c6444f361738db0a7f0
+site_1428,Okhla Phase-2,DPCC,2025,pm25_ug_m3,8760,0,8497,0,0,263,0.0,0.0,0.0,Raw_Data_2025_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,35ccb4a58731eec603fddf54121ef55672a16d7a1448451fe0135dbb2592bb23
+site_1428,Okhla Phase-2,DPCC,2025,pm10_ug_m3,8760,0,8428,0,0,332,0.0,0.0,0.0,Raw_Data_2025_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,35ccb4a58731eec603fddf54121ef55672a16d7a1448451fe0135dbb2592bb23
+site_1428,Okhla Phase-2,DPCC,2026,pm25_ug_m3,4344,0,4169,0,0,175,0.0,0.0,0.0,Raw_Data_2026_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,795708601730875aa99e6cb453526d69eee585b8ff37132713650c1364a3f112
+site_1428,Okhla Phase-2,DPCC,2026,pm10_ug_m3,4344,0,4183,0,0,161,0.0,0.0,0.0,Raw_Data_2026_site_1428_okhla_phase2_delhi_dpcc_1Hr.csv,795708601730875aa99e6cb453526d69eee585b8ff37132713650c1364a3f112
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2020,pm25_ug_m3,8784,0,7495,0,0,1289,0.0,0.0,0.0,Raw_Data_2020_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,3cceaaeffb0c1426710798ed3b456d19d64cb755dbee35ee744b60fe5b28962c
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2020,pm10_ug_m3,8784,0,8642,0,0,142,0.0,0.0,0.0,Raw_Data_2020_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,3cceaaeffb0c1426710798ed3b456d19d64cb755dbee35ee744b60fe5b28962c
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2021,pm25_ug_m3,8760,0,8605,0,0,155,0.0,0.0,0.0,Raw_Data_2021_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,4f82284676f5ad705ba7a46b85e063ae837386a22b8e0805f3090031a22cc1e7
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2021,pm10_ug_m3,8760,0,8643,0,0,117,0.0,0.0,0.0,Raw_Data_2021_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,4f82284676f5ad705ba7a46b85e063ae837386a22b8e0805f3090031a22cc1e7
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2022,pm25_ug_m3,8760,0,8638,0,0,122,0.0,0.0,0.0,Raw_Data_2022_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,dbbdfaa8401f01e5d20aceee057d3a12e4d260fd69be67f1821a7cdf88f633aa
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2022,pm10_ug_m3,8760,0,8645,0,0,115,0.0,0.0,0.0,Raw_Data_2022_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,dbbdfaa8401f01e5d20aceee057d3a12e4d260fd69be67f1821a7cdf88f633aa
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2023,pm25_ug_m3,8760,0,8455,0,0,305,0.0,0.0,0.0,Raw_Data_2023_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,b376c814794e25f51cd179863bb1276b7829ff6bcd5b2446e5a7a7fd7d770e32
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2023,pm10_ug_m3,8760,0,8430,0,0,330,0.0,0.0,0.0,Raw_Data_2023_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,b376c814794e25f51cd179863bb1276b7829ff6bcd5b2446e5a7a7fd7d770e32
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2024,pm25_ug_m3,8784,0,8627,0,0,157,0.0,0.0,0.0,Raw_Data_2024_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,90dcc0619d7ec6bf99577fb12a853d005a018230cf9776b1e9745877fa38675c
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2024,pm10_ug_m3,8784,0,8616,0,0,168,0.0,0.0,0.0,Raw_Data_2024_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,90dcc0619d7ec6bf99577fb12a853d005a018230cf9776b1e9745877fa38675c
+site_1431,Patparganj,DPCC,2019,pm25_ug_m3,8760,0,8618,0,0,142,0.0,0.0,0.0,Raw_Data_2019_site_1431_patparganj_delhi_dpcc_1Hr.csv,66cccb774bf3b4939f338ce0c08d76283e830e4f9af469cda7fd4b283b74e5e5
+site_1431,Patparganj,DPCC,2019,pm10_ug_m3,8760,0,8397,0,0,363,0.0,0.0,0.0,Raw_Data_2019_site_1431_patparganj_delhi_dpcc_1Hr.csv,66cccb774bf3b4939f338ce0c08d76283e830e4f9af469cda7fd4b283b74e5e5
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2025,pm25_ug_m3,8760,0,8512,0,0,248,0.0,0.0,0.0,Raw_Data_2025_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,9f3ce4dd2a1ad13af4f5ecce6bb96db685ed7280520b11d25e31a303ca068f1c
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2025,pm10_ug_m3,8760,0,8472,0,0,288,0.0,0.0,0.0,Raw_Data_2025_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,9f3ce4dd2a1ad13af4f5ecce6bb96db685ed7280520b11d25e31a303ca068f1c
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2026,pm25_ug_m3,4344,0,4264,0,0,80,0.0,0.0,0.0,Raw_Data_2026_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,deee6a0422a5c3caafdd94d6c1088abf8727f6b49e99c749ff681df83434420e
+site_1421,Dr. Karni Singh Shooting Range,DPCC,2026,pm10_ug_m3,4344,0,4225,0,0,119,0.0,0.0,0.0,Raw_Data_2026_site_1421_dr_karni_singh_shooting_range_delhi_dpcc_1Hr.csv,deee6a0422a5c3caafdd94d6c1088abf8727f6b49e99c749ff681df83434420e
+site_1431,Patparganj,DPCC,2020,pm25_ug_m3,8784,0,8579,0,0,205,0.0,0.0,0.0,Raw_Data_2020_site_1431_patparganj_delhi_dpcc_1Hr.csv,6001da3205310201074d7e0b4f66239fd1f5f8ea8f24788dbd4368f58cd9e0f7
+site_1431,Patparganj,DPCC,2020,pm10_ug_m3,8784,0,8552,0,0,232,0.0,0.0,0.0,Raw_Data_2020_site_1431_patparganj_delhi_dpcc_1Hr.csv,6001da3205310201074d7e0b4f66239fd1f5f8ea8f24788dbd4368f58cd9e0f7
+site_1431,Patparganj,DPCC,2021,pm25_ug_m3,8760,0,8444,0,0,316,0.0,0.0,0.0,Raw_Data_2021_site_1431_patparganj_delhi_dpcc_1Hr.csv,75ef858732e283a05d19a6c3d3cbefbef61383ec246a1d53e286a3394b966237
+site_1431,Patparganj,DPCC,2021,pm10_ug_m3,8760,0,8000,0,0,760,0.0,0.0,0.0,Raw_Data_2021_site_1431_patparganj_delhi_dpcc_1Hr.csv,75ef858732e283a05d19a6c3d3cbefbef61383ec246a1d53e286a3394b966237
+site_1431,Patparganj,DPCC,2022,pm25_ug_m3,8760,0,8480,0,0,280,0.0,0.0,0.0,Raw_Data_2022_site_1431_patparganj_delhi_dpcc_1Hr.csv,30924f6eeffe36eb9f8b5014bdf70c1639a2f7142535af22b617a605ea4a43b0
+site_1431,Patparganj,DPCC,2022,pm10_ug_m3,8760,0,8548,0,0,212,0.0,0.0,0.0,Raw_Data_2022_site_1431_patparganj_delhi_dpcc_1Hr.csv,30924f6eeffe36eb9f8b5014bdf70c1639a2f7142535af22b617a605ea4a43b0
+site_1431,Patparganj,DPCC,2023,pm25_ug_m3,8760,0,8156,0,0,604,0.0,0.0,0.0,Raw_Data_2023_site_1431_patparganj_delhi_dpcc_1Hr.csv,4e50ca3fd3994eb878d6782ea575cb0ef6a8228a052433790786b97496d24985
+site_1431,Patparganj,DPCC,2023,pm10_ug_m3,8760,0,8519,0,0,241,0.0,0.0,0.0,Raw_Data_2023_site_1431_patparganj_delhi_dpcc_1Hr.csv,4e50ca3fd3994eb878d6782ea575cb0ef6a8228a052433790786b97496d24985
+site_1431,Patparganj,DPCC,2024,pm25_ug_m3,8784,0,8621,0,0,163,0.0,0.0,0.0,Raw_Data_2024_site_1431_patparganj_delhi_dpcc_1Hr.csv,799322b0e87fd1bb835fc7a3236bd27fb48a590541e617cbd68f9a88aab92c38
+site_1431,Patparganj,DPCC,2024,pm10_ug_m3,8784,0,8614,0,0,170,0.0,0.0,0.0,Raw_Data_2024_site_1431_patparganj_delhi_dpcc_1Hr.csv,799322b0e87fd1bb835fc7a3236bd27fb48a590541e617cbd68f9a88aab92c38
+site_1431,Patparganj,DPCC,2025,pm25_ug_m3,8760,0,8585,0,0,175,0.0,0.0,0.0,Raw_Data_2025_site_1431_patparganj_delhi_dpcc_1Hr.csv,55528ddeb095fa09a2187f6f84350650a389829ff3511d9c78917202f5a3bae4
+site_1431,Patparganj,DPCC,2025,pm10_ug_m3,8760,0,8573,0,0,187,0.0,0.0,0.0,Raw_Data_2025_site_1431_patparganj_delhi_dpcc_1Hr.csv,55528ddeb095fa09a2187f6f84350650a389829ff3511d9c78917202f5a3bae4
+site_1431,Patparganj,DPCC,2026,pm25_ug_m3,4344,0,4295,0,0,49,0.0,0.0,0.0,Raw_Data_2026_site_1431_patparganj_delhi_dpcc_1Hr.csv,4ea18f76fda3db2f7dff2d6ca930b9410a73578f18fd32344aa11b9f353dc3a8
+site_1431,Patparganj,DPCC,2026,pm10_ug_m3,4344,0,4275,0,0,69,0.0,0.0,0.0,Raw_Data_2026_site_1431_patparganj_delhi_dpcc_1Hr.csv,4ea18f76fda3db2f7dff2d6ca930b9410a73578f18fd32344aa11b9f353dc3a8
+site_5024,Alipur,DPCC,2019,pm25_ug_m3,8760,0,8267,0,0,493,0.0,0.0,0.0,Raw_Data_2019_site_5024_alipur_delhi_dpcc_1Hr.csv,791f9d2118b38d7b229d05fbad933fe33b11895bc3b23fb884cf31f3568b91ff
+site_5024,Alipur,DPCC,2019,pm10_ug_m3,8760,0,8291,0,0,469,0.0,0.0,0.0,Raw_Data_2019_site_5024_alipur_delhi_dpcc_1Hr.csv,791f9d2118b38d7b229d05fbad933fe33b11895bc3b23fb884cf31f3568b91ff
+site_5024,Alipur,DPCC,2020,pm25_ug_m3,8784,0,8312,0,0,472,0.0,0.0,0.0,Raw_Data_2020_site_5024_alipur_delhi_dpcc_1Hr.csv,fc8c2341eecade0009ae969c844fb2ab2877607ffaf8ee347da33e8b8ec86d22
+site_5024,Alipur,DPCC,2020,pm10_ug_m3,8784,0,8354,0,0,430,0.0,0.0,0.0,Raw_Data_2020_site_5024_alipur_delhi_dpcc_1Hr.csv,fc8c2341eecade0009ae969c844fb2ab2877607ffaf8ee347da33e8b8ec86d22
+site_5024,Alipur,DPCC,2021,pm25_ug_m3,8760,0,8365,0,0,395,0.0,0.0,0.0,Raw_Data_2021_site_5024_alipur_delhi_dpcc_1Hr.csv,75e9e0d66d6461d3e8280a3d77cb7c5745055c18885ba7efab83a86932173f75
+site_5024,Alipur,DPCC,2021,pm10_ug_m3,8760,0,8322,0,0,438,0.0,0.0,0.0,Raw_Data_2021_site_5024_alipur_delhi_dpcc_1Hr.csv,75e9e0d66d6461d3e8280a3d77cb7c5745055c18885ba7efab83a86932173f75
+site_5024,Alipur,DPCC,2022,pm25_ug_m3,8760,0,8501,0,0,259,0.0,0.0,0.0,Raw_Data_2022_site_5024_alipur_delhi_dpcc_1Hr.csv,b2c2d80ab234f3dfc5fcd92045821a5270869bf3b5d4e284c151e4ab7627557e
+site_5024,Alipur,DPCC,2022,pm10_ug_m3,8760,0,8516,0,0,244,0.0,0.0,0.0,Raw_Data_2022_site_5024_alipur_delhi_dpcc_1Hr.csv,b2c2d80ab234f3dfc5fcd92045821a5270869bf3b5d4e284c151e4ab7627557e
+site_5024,Alipur,DPCC,2023,pm25_ug_m3,8760,0,8343,0,0,417,0.0,0.0,0.0,Raw_Data_2023_site_5024_alipur_delhi_dpcc_1Hr.csv,a1ab4e3bb7cfbc503a2759aa45de5871da97ea5c341d63347464172a0c9c3dc9
+site_5024,Alipur,DPCC,2023,pm10_ug_m3,8760,0,8222,0,0,538,0.0,0.0,0.0,Raw_Data_2023_site_5024_alipur_delhi_dpcc_1Hr.csv,a1ab4e3bb7cfbc503a2759aa45de5871da97ea5c341d63347464172a0c9c3dc9
+site_5024,Alipur,DPCC,2024,pm25_ug_m3,8784,0,8559,0,0,225,0.0,0.0,0.0,Raw_Data_2024_site_5024_alipur_delhi_dpcc_1Hr.csv,b36c4a945ba0827f8fde51a53ffe4636f6cd7014d0a2eb6820ed93a788982259
+site_5024,Alipur,DPCC,2024,pm10_ug_m3,8784,0,8547,0,0,237,0.0,0.0,0.0,Raw_Data_2024_site_5024_alipur_delhi_dpcc_1Hr.csv,b36c4a945ba0827f8fde51a53ffe4636f6cd7014d0a2eb6820ed93a788982259
+site_5024,Alipur,DPCC,2025,pm25_ug_m3,8760,0,8499,0,0,261,0.0,0.0,0.0,Raw_Data_2025_site_5024_alipur_delhi_dpcc_1Hr.csv,52b5824df47b356c9e3518921ce1d684cee3d80bdf87baa78be1fdf5cb72bc33
+site_5024,Alipur,DPCC,2025,pm10_ug_m3,8760,0,8476,0,0,284,0.0,0.0,0.0,Raw_Data_2025_site_5024_alipur_delhi_dpcc_1Hr.csv,52b5824df47b356c9e3518921ce1d684cee3d80bdf87baa78be1fdf5cb72bc33
+site_1561,Mundka,DPCC,2019,pm25_ug_m3,8760,0,8502,0,0,258,0.0,0.0,0.0,Raw_Data_2019_site_1561_mundka_delhi_dpcc_1Hr.csv,14958d24164375cbf4eac54a4eb64c767d16d69ee11a308293c102fccd98e55d
+site_1561,Mundka,DPCC,2019,pm10_ug_m3,8760,0,8293,0,0,467,0.0,0.0,0.0,Raw_Data_2019_site_1561_mundka_delhi_dpcc_1Hr.csv,14958d24164375cbf4eac54a4eb64c767d16d69ee11a308293c102fccd98e55d
+site_5024,Alipur,DPCC,2026,pm25_ug_m3,4344,0,4202,0,0,142,0.0,0.0,0.0,Raw_Data_2026_site_5024_alipur_delhi_dpcc_1Hr.csv,3fd15050fe85d090d8bbf3f60650766f3b60c18dda81406c13938e8423691f96
+site_5024,Alipur,DPCC,2026,pm10_ug_m3,4344,0,4153,0,0,191,0.0,0.0,0.0,Raw_Data_2026_site_5024_alipur_delhi_dpcc_1Hr.csv,3fd15050fe85d090d8bbf3f60650766f3b60c18dda81406c13938e8423691f96
+site_1561,Mundka,DPCC,2020,pm25_ug_m3,8784,0,8344,0,0,440,0.0,0.0,0.0,Raw_Data_2020_site_1561_mundka_delhi_dpcc_1Hr.csv,8f2c10f9ccec0e563bb2d67fed63eacbb8e0127d18d666217995850e9cd748df
+site_1561,Mundka,DPCC,2020,pm10_ug_m3,8784,0,8311,0,0,473,0.0,0.0,0.0,Raw_Data_2020_site_1561_mundka_delhi_dpcc_1Hr.csv,8f2c10f9ccec0e563bb2d67fed63eacbb8e0127d18d666217995850e9cd748df
+site_1561,Mundka,DPCC,2021,pm25_ug_m3,8760,0,8455,0,0,305,0.0,0.0,0.0,Raw_Data_2021_site_1561_mundka_delhi_dpcc_1Hr.csv,6fc67e5ab6dcb32fe94b3d157a0585a350d67f79e480d853508904ebd995f951
+site_1561,Mundka,DPCC,2021,pm10_ug_m3,8760,0,8337,0,0,423,0.0,0.0,0.0,Raw_Data_2021_site_1561_mundka_delhi_dpcc_1Hr.csv,6fc67e5ab6dcb32fe94b3d157a0585a350d67f79e480d853508904ebd995f951
+site_1561,Mundka,DPCC,2022,pm25_ug_m3,8760,0,8546,0,0,214,0.0,0.0,0.0,Raw_Data_2022_site_1561_mundka_delhi_dpcc_1Hr.csv,9dfe4b88a126bb051569e10c4515770d41a7a8e6afc2af8aaca6a8a129055c80
+site_1561,Mundka,DPCC,2022,pm10_ug_m3,8760,0,8492,0,0,268,0.0,0.0,0.0,Raw_Data_2022_site_1561_mundka_delhi_dpcc_1Hr.csv,9dfe4b88a126bb051569e10c4515770d41a7a8e6afc2af8aaca6a8a129055c80
+site_1561,Mundka,DPCC,2023,pm25_ug_m3,8760,0,8407,0,0,353,0.0,0.0,0.0,Raw_Data_2023_site_1561_mundka_delhi_dpcc_1Hr.csv,3b90681c52ce3e02a85f45dfcc81393a78fb63fc2018f15302136c06311a0600
+site_1561,Mundka,DPCC,2023,pm10_ug_m3,8760,0,8359,0,0,401,0.0,0.0,0.0,Raw_Data_2023_site_1561_mundka_delhi_dpcc_1Hr.csv,3b90681c52ce3e02a85f45dfcc81393a78fb63fc2018f15302136c06311a0600
+site_1561,Mundka,DPCC,2024,pm25_ug_m3,8784,0,8486,0,0,298,0.0,0.0,0.0,Raw_Data_2024_site_1561_mundka_delhi_dpcc_1Hr.csv,485f2125780cdf2234d8437ed8aedc7f9b004963cc1f21120916e46570bf06a5
+site_1561,Mundka,DPCC,2024,pm10_ug_m3,8784,0,8332,0,0,452,0.0,0.0,0.0,Raw_Data_2024_site_1561_mundka_delhi_dpcc_1Hr.csv,485f2125780cdf2234d8437ed8aedc7f9b004963cc1f21120916e46570bf06a5
+site_1561,Mundka,DPCC,2025,pm25_ug_m3,8760,0,8502,0,0,258,0.0,0.0,0.0,Raw_Data_2025_site_1561_mundka_delhi_dpcc_1Hr.csv,de80aea5ecdacee858d5cb499b961ac70ed079dec0590b80b177e7b9e55e39a2
+site_1561,Mundka,DPCC,2025,pm10_ug_m3,8760,0,8436,0,0,324,0.0,0.0,0.0,Raw_Data_2025_site_1561_mundka_delhi_dpcc_1Hr.csv,de80aea5ecdacee858d5cb499b961ac70ed079dec0590b80b177e7b9e55e39a2
+site_1560,Bawana,DPCC,2019,pm25_ug_m3,8760,0,8646,0,0,114,0.0,0.0,0.0,Raw_Data_2019_site_1560_bawana_delhi_dpcc_1Hr.csv,b0aa239a55bb2b0386570b727351543e78076888b8b54166fde87e28f1edc229
+site_1560,Bawana,DPCC,2019,pm10_ug_m3,8760,0,7649,0,0,1111,0.0,0.0,0.0,Raw_Data_2019_site_1560_bawana_delhi_dpcc_1Hr.csv,b0aa239a55bb2b0386570b727351543e78076888b8b54166fde87e28f1edc229
+site_1560,Bawana,DPCC,2020,pm25_ug_m3,8784,0,8294,0,0,490,0.0,0.0,0.0,Raw_Data_2020_site_1560_bawana_delhi_dpcc_1Hr.csv,c8af7b4a708c68d1c914619b527952250954a6a9b86f58d5a76a46c59d4648d2
+site_1560,Bawana,DPCC,2020,pm10_ug_m3,8784,0,8497,0,0,287,0.0,0.0,0.0,Raw_Data_2020_site_1560_bawana_delhi_dpcc_1Hr.csv,c8af7b4a708c68d1c914619b527952250954a6a9b86f58d5a76a46c59d4648d2
+site_1561,Mundka,DPCC,2026,pm25_ug_m3,4344,0,4239,0,0,105,0.0,0.0,0.0,Raw_Data_2026_site_1561_mundka_delhi_dpcc_1Hr.csv,f0f73f3e5746d3e2fa38266f99038fbde8348dc1b80de5f872016b1044228083
+site_1561,Mundka,DPCC,2026,pm10_ug_m3,4344,0,4192,0,0,152,0.0,0.0,0.0,Raw_Data_2026_site_1561_mundka_delhi_dpcc_1Hr.csv,f0f73f3e5746d3e2fa38266f99038fbde8348dc1b80de5f872016b1044228083
+site_1560,Bawana,DPCC,2021,pm25_ug_m3,8760,0,8460,0,0,300,0.0,0.0,0.0,Raw_Data_2021_site_1560_bawana_delhi_dpcc_1Hr.csv,c67019c262f55fa96096ba96288237dd246b60a63272e195b0cf995a95af2fde
+site_1560,Bawana,DPCC,2021,pm10_ug_m3,8760,0,8423,0,0,337,0.0,0.0,0.0,Raw_Data_2021_site_1560_bawana_delhi_dpcc_1Hr.csv,c67019c262f55fa96096ba96288237dd246b60a63272e195b0cf995a95af2fde
+site_1560,Bawana,DPCC,2022,pm25_ug_m3,8760,0,8636,0,0,124,0.0,0.0,0.0,Raw_Data_2022_site_1560_bawana_delhi_dpcc_1Hr.csv,f79bf1fbffa0cb5a21e75f4e325e10009a3be9a665d9ae6bc7820cb09b12e32f
+site_1560,Bawana,DPCC,2022,pm10_ug_m3,8760,0,8648,0,0,112,0.0,0.0,0.0,Raw_Data_2022_site_1560_bawana_delhi_dpcc_1Hr.csv,f79bf1fbffa0cb5a21e75f4e325e10009a3be9a665d9ae6bc7820cb09b12e32f
+site_1560,Bawana,DPCC,2023,pm25_ug_m3,8760,0,8345,0,0,415,0.0,0.0,0.0,Raw_Data_2023_site_1560_bawana_delhi_dpcc_1Hr.csv,5b2bd6820d62d5ec73a4b730d29e118d7fa8a2629ebb330bcaba5112919a8bda
+site_1560,Bawana,DPCC,2023,pm10_ug_m3,8760,0,8367,0,0,393,0.0,0.0,0.0,Raw_Data_2023_site_1560_bawana_delhi_dpcc_1Hr.csv,5b2bd6820d62d5ec73a4b730d29e118d7fa8a2629ebb330bcaba5112919a8bda
+site_1560,Bawana,DPCC,2024,pm25_ug_m3,8784,0,8606,0,0,178,0.0,0.0,0.0,Raw_Data_2024_site_1560_bawana_delhi_dpcc_1Hr.csv,d710a69c6ead9398d191e61d22d3763db4e64e472a218d4b2b9c5991ba65ec1d
+site_1560,Bawana,DPCC,2024,pm10_ug_m3,8784,0,8631,0,0,153,0.0,0.0,0.0,Raw_Data_2024_site_1560_bawana_delhi_dpcc_1Hr.csv,d710a69c6ead9398d191e61d22d3763db4e64e472a218d4b2b9c5991ba65ec1d
+site_1560,Bawana,DPCC,2025,pm25_ug_m3,8760,0,8560,0,0,200,0.0,0.0,0.0,Raw_Data_2025_site_1560_bawana_delhi_dpcc_1Hr.csv,2af24b8f9d87a64cdd875abf4daf997edd4640d00210a46fbb4039b58e9b0231
+site_1560,Bawana,DPCC,2025,pm10_ug_m3,8760,0,8575,0,0,185,0.0,0.0,0.0,Raw_Data_2025_site_1560_bawana_delhi_dpcc_1Hr.csv,2af24b8f9d87a64cdd875abf4daf997edd4640d00210a46fbb4039b58e9b0231
+site_1560,Bawana,DPCC,2026,pm25_ug_m3,4344,0,4258,0,0,86,0.0,0.0,0.0,Raw_Data_2026_site_1560_bawana_delhi_dpcc_1Hr.csv,6d94a1cd428819b22369bdacf168f65a8f7d249a6480305801e22b079655f85f
+site_1560,Bawana,DPCC,2026,pm10_ug_m3,4344,0,4298,0,0,46,0.0,0.0,0.0,Raw_Data_2026_site_1560_bawana_delhi_dpcc_1Hr.csv,6d94a1cd428819b22369bdacf168f65a8f7d249a6480305801e22b079655f85f
+site_1432,Sonia Vihar,DPCC,2019,pm25_ug_m3,8760,0,8547,0,0,213,0.0,0.0,0.0,Raw_Data_2019_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,6441cb51569a98338a34b5cb44535d8185acddeff2a0a04249c672ed21cd7f63
+site_1432,Sonia Vihar,DPCC,2019,pm10_ug_m3,8760,0,8228,0,0,532,0.0,0.0,0.0,Raw_Data_2019_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,6441cb51569a98338a34b5cb44535d8185acddeff2a0a04249c672ed21cd7f63
+site_1432,Sonia Vihar,DPCC,2020,pm25_ug_m3,8784,0,8355,0,0,429,0.0,0.0,0.0,Raw_Data_2020_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,325fa6571ff351b3aea316840f83594f5ff4e98c761d159ddb2f8e68e309593a
+site_1432,Sonia Vihar,DPCC,2020,pm10_ug_m3,8784,0,8371,0,0,413,0.0,0.0,0.0,Raw_Data_2020_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,325fa6571ff351b3aea316840f83594f5ff4e98c761d159ddb2f8e68e309593a
+site_1432,Sonia Vihar,DPCC,2021,pm25_ug_m3,8760,0,8443,0,0,317,0.0,0.0,0.0,Raw_Data_2021_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,097b89982cc529f7036752f7d4ca280d1e868ab5da04cc210a0772c441569ff4
+site_1432,Sonia Vihar,DPCC,2021,pm10_ug_m3,8760,0,8206,0,0,554,0.0,0.0,0.0,Raw_Data_2021_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,097b89982cc529f7036752f7d4ca280d1e868ab5da04cc210a0772c441569ff4
+site_1432,Sonia Vihar,DPCC,2022,pm25_ug_m3,8760,0,8476,0,0,284,0.0,0.0,0.0,Raw_Data_2022_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,4525f6dae5221d978fb88c5437cbd8a5b426a1638e0844dd831df6dff2e5744b
+site_1432,Sonia Vihar,DPCC,2022,pm10_ug_m3,8760,0,8494,0,0,266,0.0,0.0,0.0,Raw_Data_2022_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,4525f6dae5221d978fb88c5437cbd8a5b426a1638e0844dd831df6dff2e5744b
+site_1432,Sonia Vihar,DPCC,2023,pm25_ug_m3,8760,0,8420,0,0,340,0.0,0.0,0.0,Raw_Data_2023_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,e45ebe6eefc4c199e832f9a1d9a0a8a47ab380b30dc857b7d5edf06cb70b8516
+site_1432,Sonia Vihar,DPCC,2023,pm10_ug_m3,8760,0,8361,0,0,399,0.0,0.0,0.0,Raw_Data_2023_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,e45ebe6eefc4c199e832f9a1d9a0a8a47ab380b30dc857b7d5edf06cb70b8516
+site_1432,Sonia Vihar,DPCC,2024,pm25_ug_m3,8784,0,8365,0,0,419,0.0,0.0,0.0,Raw_Data_2024_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,bf54c9207b7defdced2bfe55385011355b66e396816a3ec488c94f071af2c26e
+site_1432,Sonia Vihar,DPCC,2024,pm10_ug_m3,8784,0,8497,0,0,287,0.0,0.0,0.0,Raw_Data_2024_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,bf54c9207b7defdced2bfe55385011355b66e396816a3ec488c94f071af2c26e
+site_1432,Sonia Vihar,DPCC,2025,pm25_ug_m3,8760,0,8411,0,0,349,0.0,0.0,0.0,Raw_Data_2025_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,3d7b515cbfa1ed01f0d689a4f562bfda87cdbd86ef5b111be44ddf4681abc72e
+site_1432,Sonia Vihar,DPCC,2025,pm10_ug_m3,8760,0,8441,0,0,319,0.0,0.0,0.0,Raw_Data_2025_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,3d7b515cbfa1ed01f0d689a4f562bfda87cdbd86ef5b111be44ddf4681abc72e
+site_1432,Sonia Vihar,DPCC,2026,pm25_ug_m3,4344,0,4214,0,0,130,0.0,0.0,0.0,Raw_Data_2026_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,b708037bf30c2c8fa78adfb209fc6e82eaf3ce6321d05a6557e1f43af49c8161
+site_1432,Sonia Vihar,DPCC,2026,pm10_ug_m3,4344,0,4137,0,0,207,0.0,0.0,0.0,Raw_Data_2026_site_1432_sonia_vihar_delhi_dpcc_1Hr.csv,b708037bf30c2c8fa78adfb209fc6e82eaf3ce6321d05a6557e1f43af49c8161
+site_1563,Pusa,DPCC,2019,pm25_ug_m3,8760,0,8642,0,0,118,0.0,0.0,0.0,Raw_Data_2019_site_1563_pusa_delhi_dpcc_1Hr.csv,49cfa8527d424d928b9ca4f1ef16ad295cf40ad66e1260dc278e964895cb7753
+site_1563,Pusa,DPCC,2019,pm10_ug_m3,8760,0,8607,0,0,153,0.0,0.0,0.0,Raw_Data_2019_site_1563_pusa_delhi_dpcc_1Hr.csv,49cfa8527d424d928b9ca4f1ef16ad295cf40ad66e1260dc278e964895cb7753
+site_1563,Pusa,DPCC,2020,pm25_ug_m3,8784,0,7729,0,0,1055,0.0,0.0,0.0,Raw_Data_2020_site_1563_pusa_delhi_dpcc_1Hr.csv,7fcadda0daefd9e591742256df9e735f8ea059695a69365e7859cdcf716b11a8
+site_1563,Pusa,DPCC,2020,pm10_ug_m3,8784,0,7789,0,0,995,0.0,0.0,0.0,Raw_Data_2020_site_1563_pusa_delhi_dpcc_1Hr.csv,7fcadda0daefd9e591742256df9e735f8ea059695a69365e7859cdcf716b11a8
+site_1563,Pusa,DPCC,2021,pm25_ug_m3,8760,0,8475,0,0,285,0.0,0.0,0.0,Raw_Data_2021_site_1563_pusa_delhi_dpcc_1Hr.csv,3f4e83c72a6f84f7d5c5d9dc54fc4bc96e7b247b5ba4abbb9dbaee33accbaa30
+site_1563,Pusa,DPCC,2021,pm10_ug_m3,8760,0,8199,0,0,561,0.0,0.0,0.0,Raw_Data_2021_site_1563_pusa_delhi_dpcc_1Hr.csv,3f4e83c72a6f84f7d5c5d9dc54fc4bc96e7b247b5ba4abbb9dbaee33accbaa30
+site_1563,Pusa,DPCC,2022,pm25_ug_m3,8760,0,8384,0,0,376,0.0,0.0,0.0,Raw_Data_2022_site_1563_pusa_delhi_dpcc_1Hr.csv,b34bfa1ad30fb70dada493ff13e870e9a18ce929dc57eab5c3d8cd3d2acd545a
+site_1563,Pusa,DPCC,2022,pm10_ug_m3,8760,0,8394,0,0,366,0.0,0.0,0.0,Raw_Data_2022_site_1563_pusa_delhi_dpcc_1Hr.csv,b34bfa1ad30fb70dada493ff13e870e9a18ce929dc57eab5c3d8cd3d2acd545a
+site_1563,Pusa,DPCC,2023,pm25_ug_m3,8760,0,8331,0,0,429,0.0,0.0,0.0,Raw_Data_2023_site_1563_pusa_delhi_dpcc_1Hr.csv,b1f07548eeb20ac6386e8e5f7960ecdda6f633fa8d078cf561ee3aecbb17b7f5
+site_1563,Pusa,DPCC,2023,pm10_ug_m3,8760,0,8312,0,0,448,0.0,0.0,0.0,Raw_Data_2023_site_1563_pusa_delhi_dpcc_1Hr.csv,b1f07548eeb20ac6386e8e5f7960ecdda6f633fa8d078cf561ee3aecbb17b7f5
+site_1563,Pusa,DPCC,2024,pm25_ug_m3,8784,0,8483,0,0,301,0.0,0.0,0.0,Raw_Data_2024_site_1563_pusa_delhi_dpcc_1Hr.csv,eb1c63bb7e0f991f78aefede5ed743f3661bb2296a5f87a7498e7ca3de51f00e
+site_1563,Pusa,DPCC,2024,pm10_ug_m3,8784,0,8523,0,0,261,0.0,0.0,0.0,Raw_Data_2024_site_1563_pusa_delhi_dpcc_1Hr.csv,eb1c63bb7e0f991f78aefede5ed743f3661bb2296a5f87a7498e7ca3de51f00e
+site_1563,Pusa,DPCC,2025,pm25_ug_m3,8760,0,8491,0,0,269,0.0,0.0,0.0,Raw_Data_2025_site_1563_pusa_delhi_dpcc_1Hr.csv,48fbdba09d8ec4175ab39d8395232102af1097d7b04ed6cb438eaad063ddf4fc
+site_1563,Pusa,DPCC,2025,pm10_ug_m3,8760,0,8452,0,0,308,0.0,0.0,0.0,Raw_Data_2025_site_1563_pusa_delhi_dpcc_1Hr.csv,48fbdba09d8ec4175ab39d8395232102af1097d7b04ed6cb438eaad063ddf4fc
+site_1563,Pusa,DPCC,2026,pm25_ug_m3,4344,0,4289,0,0,55,0.0,0.0,0.0,Raw_Data_2026_site_1563_pusa_delhi_dpcc_1Hr.csv,18f0a03545fcf4bdea4b391d4bbcc2ce512f96d44da21996801ae89ef700f2ce
+site_1563,Pusa,DPCC,2026,pm10_ug_m3,4344,0,4274,0,0,70,0.0,0.0,0.0,Raw_Data_2026_site_1563_pusa_delhi_dpcc_1Hr.csv,18f0a03545fcf4bdea4b391d4bbcc2ce512f96d44da21996801ae89ef700f2ce
+site_1423,Jahangirpuri,DPCC,2019,pm25_ug_m3,8760,0,8604,0,0,156,0.0,0.0,0.0,Raw_Data_2019_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,1dcaed1a40f5736f5dce48a9cd8964b4ece26782b7441f8d46f51fdc776c17a5
+site_1423,Jahangirpuri,DPCC,2019,pm10_ug_m3,8760,0,8559,0,0,201,0.0,0.0,0.0,Raw_Data_2019_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,1dcaed1a40f5736f5dce48a9cd8964b4ece26782b7441f8d46f51fdc776c17a5
+site_1423,Jahangirpuri,DPCC,2020,pm25_ug_m3,8784,0,8517,0,0,267,0.0,0.0,0.0,Raw_Data_2020_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,eead4878b679fa7fc828403f09fdf548c33ade385b79877f185e1acf03039464
+site_1423,Jahangirpuri,DPCC,2020,pm10_ug_m3,8784,0,8313,0,0,471,0.0,0.0,0.0,Raw_Data_2020_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,eead4878b679fa7fc828403f09fdf548c33ade385b79877f185e1acf03039464
+site_1423,Jahangirpuri,DPCC,2021,pm25_ug_m3,8760,0,8288,0,0,472,0.0,0.0,0.0,Raw_Data_2021_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,c182c0f6cdf3dc83803f7e6456d3392b03e81e98c65220372412b621b6d34201
+site_1423,Jahangirpuri,DPCC,2021,pm10_ug_m3,8760,0,8489,0,0,271,0.0,0.0,0.0,Raw_Data_2021_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,c182c0f6cdf3dc83803f7e6456d3392b03e81e98c65220372412b621b6d34201
+site_1423,Jahangirpuri,DPCC,2022,pm25_ug_m3,8760,0,8485,0,0,275,0.0,0.0,0.0,Raw_Data_2022_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,85fa8cf451c2e63af85c099c08ae84e16859093182eb8625faf65f2fdb0f7f35
+site_1423,Jahangirpuri,DPCC,2022,pm10_ug_m3,8760,0,8491,0,0,269,0.0,0.0,0.0,Raw_Data_2022_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,85fa8cf451c2e63af85c099c08ae84e16859093182eb8625faf65f2fdb0f7f35
+site_1423,Jahangirpuri,DPCC,2023,pm25_ug_m3,8760,0,8308,0,0,452,0.0,0.0,0.0,Raw_Data_2023_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,8e6f01ad4762a4a9a7c1fbaa88edd71f56c531cf0d15bad6714c3ed005489f75
+site_1423,Jahangirpuri,DPCC,2023,pm10_ug_m3,8760,0,8270,0,0,490,0.0,0.0,0.0,Raw_Data_2023_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,8e6f01ad4762a4a9a7c1fbaa88edd71f56c531cf0d15bad6714c3ed005489f75
+site_1423,Jahangirpuri,DPCC,2024,pm25_ug_m3,8784,0,8454,0,0,330,0.0,0.0,0.0,Raw_Data_2024_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,f7373e98c579de8f47a7ae81dcef40b6138d6012ab1038c063ce8625941cb861
+site_1423,Jahangirpuri,DPCC,2024,pm10_ug_m3,8784,0,8370,0,0,414,0.0,0.0,0.0,Raw_Data_2024_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,f7373e98c579de8f47a7ae81dcef40b6138d6012ab1038c063ce8625941cb861
+site_1423,Jahangirpuri,DPCC,2025,pm25_ug_m3,8760,0,8372,0,0,388,0.0,0.0,0.0,Raw_Data_2025_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,ef4c7558b353ecbda09cbfd608d7e4cf38f8931528f38b622657117d408985ad
+site_1423,Jahangirpuri,DPCC,2025,pm10_ug_m3,8760,0,8388,0,0,372,0.0,0.0,0.0,Raw_Data_2025_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,ef4c7558b353ecbda09cbfd608d7e4cf38f8931528f38b622657117d408985ad
+site_1423,Jahangirpuri,DPCC,2026,pm25_ug_m3,4344,0,4191,0,0,153,0.0,0.0,0.0,Raw_Data_2026_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,9691b320860a73be231db23cf3d6eef0e7b8029e7e979e0ee37af80073e00dc2
+site_1423,Jahangirpuri,DPCC,2026,pm10_ug_m3,4344,0,4221,0,0,123,0.0,0.0,0.0,Raw_Data_2026_site_1423_jahangirpuri_delhi_dpcc_1Hr.csv,9691b320860a73be231db23cf3d6eef0e7b8029e7e979e0ee37af80073e00dc2
+site_1424,Jawaharlal Nehru Stadium,DPCC,2019,pm25_ug_m3,8760,0,8567,0,0,193,0.0,0.0,0.0,Raw_Data_2019_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,41988d2039e60e14323deba3b5c64179943ca98617499cf0ae550ee0e867fa29
+site_1424,Jawaharlal Nehru Stadium,DPCC,2019,pm10_ug_m3,8760,0,8439,0,0,321,0.0,0.0,0.0,Raw_Data_2019_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,41988d2039e60e14323deba3b5c64179943ca98617499cf0ae550ee0e867fa29
+site_1424,Jawaharlal Nehru Stadium,DPCC,2020,pm25_ug_m3,8784,0,8449,0,0,335,0.0,0.0,0.0,Raw_Data_2020_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,b958c4e7d6128b40de23bd322cc9cf9201d5541ad6f8c49349c394e7a6021d74
+site_1424,Jawaharlal Nehru Stadium,DPCC,2020,pm10_ug_m3,8784,0,8540,0,0,244,0.0,0.0,0.0,Raw_Data_2020_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,b958c4e7d6128b40de23bd322cc9cf9201d5541ad6f8c49349c394e7a6021d74
+site_1424,Jawaharlal Nehru Stadium,DPCC,2021,pm25_ug_m3,8760,0,8468,0,0,292,0.0,0.0,0.0,Raw_Data_2021_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,56a90e66b5fa7f2262e93e28f335fbfa573bf226528fa671c8653e6140d4f2de
+site_1424,Jawaharlal Nehru Stadium,DPCC,2021,pm10_ug_m3,8760,0,8438,0,0,322,0.0,0.0,0.0,Raw_Data_2021_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,56a90e66b5fa7f2262e93e28f335fbfa573bf226528fa671c8653e6140d4f2de
+site_1424,Jawaharlal Nehru Stadium,DPCC,2022,pm25_ug_m3,8760,0,8310,0,0,450,0.0,0.0,0.0,Raw_Data_2022_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,f3d54c4b6a555a1a35cac837d1e7b2dada74272764d26bb1e7bcea01323910e1
+site_1424,Jawaharlal Nehru Stadium,DPCC,2022,pm10_ug_m3,8760,0,8264,0,0,496,0.0,0.0,0.0,Raw_Data_2022_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,f3d54c4b6a555a1a35cac837d1e7b2dada74272764d26bb1e7bcea01323910e1
+site_1424,Jawaharlal Nehru Stadium,DPCC,2023,pm25_ug_m3,8760,0,8333,0,0,427,0.0,0.0,0.0,Raw_Data_2023_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,6fe5c239b06a8123de4e23f739435ee6387a6119064fda7f2093aa610da26f82
+site_1424,Jawaharlal Nehru Stadium,DPCC,2023,pm10_ug_m3,8760,0,7416,0,0,1344,0.0,0.0,0.0,Raw_Data_2023_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,6fe5c239b06a8123de4e23f739435ee6387a6119064fda7f2093aa610da26f82
+site_1424,Jawaharlal Nehru Stadium,DPCC,2024,pm25_ug_m3,8784,0,8604,0,0,180,0.0,0.0,0.0,Raw_Data_2024_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,ecb80a2abbf5ca1e1611ab5c6386a02d889997adb01476920ba3fb441ab658c1
+site_1424,Jawaharlal Nehru Stadium,DPCC,2024,pm10_ug_m3,8784,0,8631,0,0,153,0.0,0.0,0.0,Raw_Data_2024_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,ecb80a2abbf5ca1e1611ab5c6386a02d889997adb01476920ba3fb441ab658c1
+site_125,Punjabi Bagh,DPCC,2019,pm25_ug_m3,8760,0,8473,0,0,287,0.0,0.0,0.0,Raw_Data_2019_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,6176978a2639cb20900f0fbbe5618500f7fa18dbb479404813475c072da3deb2
+site_125,Punjabi Bagh,DPCC,2019,pm10_ug_m3,8760,0,8496,0,0,264,0.0,0.0,0.0,Raw_Data_2019_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,6176978a2639cb20900f0fbbe5618500f7fa18dbb479404813475c072da3deb2
+site_125,Punjabi Bagh,DPCC,2020,pm25_ug_m3,8784,0,8303,0,0,481,0.0,0.0,0.0,Raw_Data_2020_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,db94de0b1e57f9f9efb5f0ea4a8af69b9883aec935865836af76bb9afc52e65b
+site_125,Punjabi Bagh,DPCC,2020,pm10_ug_m3,8784,0,8110,0,0,674,0.0,0.0,0.0,Raw_Data_2020_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,db94de0b1e57f9f9efb5f0ea4a8af69b9883aec935865836af76bb9afc52e65b
+site_125,Punjabi Bagh,DPCC,2021,pm25_ug_m3,8760,0,8319,0,0,441,0.0,0.0,0.0,Raw_Data_2021_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,671713b135b38b0e913eaf5651a3add3773cd2cbde79b44660cc6ec9618b116d
+site_125,Punjabi Bagh,DPCC,2021,pm10_ug_m3,8760,0,8357,0,0,403,0.0,0.0,0.0,Raw_Data_2021_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,671713b135b38b0e913eaf5651a3add3773cd2cbde79b44660cc6ec9618b116d
+site_125,Punjabi Bagh,DPCC,2022,pm25_ug_m3,8760,0,8469,0,0,291,0.0,0.0,0.0,Raw_Data_2022_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,5f507b7074b2aa078c54860cddabdf54590384524a96b0e91a27edaf642a4acd
+site_125,Punjabi Bagh,DPCC,2022,pm10_ug_m3,8760,0,8510,0,0,250,0.0,0.0,0.0,Raw_Data_2022_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,5f507b7074b2aa078c54860cddabdf54590384524a96b0e91a27edaf642a4acd
+site_1424,Jawaharlal Nehru Stadium,DPCC,2025,pm25_ug_m3,8760,0,8425,0,0,335,0.0,0.0,0.0,Raw_Data_2025_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,337eda55d88ee1144f8d69b213029f8488318f9b6d9aa8b1114fa37138b6dfda
+site_1424,Jawaharlal Nehru Stadium,DPCC,2025,pm10_ug_m3,8760,0,8454,0,0,306,0.0,0.0,0.0,Raw_Data_2025_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,337eda55d88ee1144f8d69b213029f8488318f9b6d9aa8b1114fa37138b6dfda
+site_1424,Jawaharlal Nehru Stadium,DPCC,2026,pm25_ug_m3,4344,0,4148,0,0,196,0.0,0.0,0.0,Raw_Data_2026_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,ddd51f9558d2e6fde0cd9895ab6d3ecf719c2eba8ce0c6e1389232905218ccb7
+site_1424,Jawaharlal Nehru Stadium,DPCC,2026,pm10_ug_m3,4344,0,4156,0,0,188,0.0,0.0,0.0,Raw_Data_2026_site_1424_jawaharlal_nehru_stadium_delhi_dpcc_1Hr.csv,ddd51f9558d2e6fde0cd9895ab6d3ecf719c2eba8ce0c6e1389232905218ccb7
+site_1420,Ashok Vihar,DPCC,2019,pm25_ug_m3,8760,0,8673,0,0,87,0.0,0.0,0.0,Raw_Data_2019_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,550b3e68168342da9715281ffc595dcce01411f125bf2fffb19d8db0b07afbd7
+site_1420,Ashok Vihar,DPCC,2019,pm10_ug_m3,8760,0,8663,0,0,97,0.0,0.0,0.0,Raw_Data_2019_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,550b3e68168342da9715281ffc595dcce01411f125bf2fffb19d8db0b07afbd7
+site_125,Punjabi Bagh,DPCC,2023,pm25_ug_m3,8760,0,8354,0,0,406,0.0,0.0,0.0,Raw_Data_2023_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,97c4ff1e62b84253099b1e8035d1d67ceeebfbf5eaf2b6b09edd61b2ab99374f
+site_125,Punjabi Bagh,DPCC,2023,pm10_ug_m3,8760,0,8322,0,0,438,0.0,0.0,0.0,Raw_Data_2023_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,97c4ff1e62b84253099b1e8035d1d67ceeebfbf5eaf2b6b09edd61b2ab99374f
+site_125,Punjabi Bagh,DPCC,2024,pm25_ug_m3,8784,0,8555,0,0,229,0.0,0.0,0.0,Raw_Data_2024_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,6373a74ee8185cafcf0b81e1bb87a446231d4cc1a060d4de129937b7123e1aad
+site_125,Punjabi Bagh,DPCC,2024,pm10_ug_m3,8784,0,8545,0,0,239,0.0,0.0,0.0,Raw_Data_2024_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,6373a74ee8185cafcf0b81e1bb87a446231d4cc1a060d4de129937b7123e1aad
+site_125,Punjabi Bagh,DPCC,2025,pm25_ug_m3,8760,0,8100,0,0,660,0.0,0.0,0.0,Raw_Data_2025_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,0ae394a69b9e96e4ecb647240ca92cc6965106eae7901f992bfe08bacce41252
+site_125,Punjabi Bagh,DPCC,2025,pm10_ug_m3,8760,0,8059,0,0,701,0.0,0.0,0.0,Raw_Data_2025_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,0ae394a69b9e96e4ecb647240ca92cc6965106eae7901f992bfe08bacce41252
+site_125,Punjabi Bagh,DPCC,2026,pm25_ug_m3,4344,0,4190,0,0,154,0.0,0.0,0.0,Raw_Data_2026_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,f776e3c4d800d0061f737f2b2652622c90fcfd1d45d827c04f9bde4c39f17271
+site_125,Punjabi Bagh,DPCC,2026,pm10_ug_m3,4344,0,4231,0,0,113,0.0,0.0,0.0,Raw_Data_2026_site_125_punjabi_bagh_delhi_dpcc_1Hr.csv,f776e3c4d800d0061f737f2b2652622c90fcfd1d45d827c04f9bde4c39f17271
+site_1420,Ashok Vihar,DPCC,2020,pm25_ug_m3,8784,0,8045,0,0,739,0.0,0.0,0.0,Raw_Data_2020_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,e7fbe760a24b54e87b1fd5da1c4ad6b280eab86fc6a82d64b3b91daaa60e9c51
+site_1420,Ashok Vihar,DPCC,2020,pm10_ug_m3,8784,0,8569,0,0,215,0.0,0.0,0.0,Raw_Data_2020_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,e7fbe760a24b54e87b1fd5da1c4ad6b280eab86fc6a82d64b3b91daaa60e9c51
+site_1420,Ashok Vihar,DPCC,2021,pm25_ug_m3,8760,0,8214,0,0,546,0.0,0.0,0.0,Raw_Data_2021_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,88055d1b8d761a7b7d26cfd09e78667e1eb14984851592af35fb50ca2d125560
+site_1420,Ashok Vihar,DPCC,2021,pm10_ug_m3,8760,0,8542,0,0,218,0.0,0.0,0.0,Raw_Data_2021_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,88055d1b8d761a7b7d26cfd09e78667e1eb14984851592af35fb50ca2d125560
+site_1420,Ashok Vihar,DPCC,2022,pm25_ug_m3,8760,0,8372,0,0,388,0.0,0.0,0.0,Raw_Data_2022_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,a2596a281bbf7c269dd692a5286e15fbcd62ee6fbae42e8d7d825335826688bc
+site_1420,Ashok Vihar,DPCC,2022,pm10_ug_m3,8760,0,8435,0,0,325,0.0,0.0,0.0,Raw_Data_2022_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,a2596a281bbf7c269dd692a5286e15fbcd62ee6fbae42e8d7d825335826688bc
+site_1420,Ashok Vihar,DPCC,2023,pm25_ug_m3,8760,0,7888,0,0,872,0.0,0.0,0.0,Raw_Data_2023_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,32b320acaa78a3faccd5fc89cdff71699eec307125f06459a712008b4dfefb38
+site_1420,Ashok Vihar,DPCC,2023,pm10_ug_m3,8760,0,7504,0,0,1256,0.0,0.0,0.0,Raw_Data_2023_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,32b320acaa78a3faccd5fc89cdff71699eec307125f06459a712008b4dfefb38
+site_1420,Ashok Vihar,DPCC,2024,pm25_ug_m3,8784,0,8619,0,0,165,0.0,0.0,0.0,Raw_Data_2024_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,26f98e5106b5116425ca455d97a5f30e8673672c18bc163bec4e9ea8ccf11f00
+site_1420,Ashok Vihar,DPCC,2024,pm10_ug_m3,8784,0,8629,0,0,155,0.0,0.0,0.0,Raw_Data_2024_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,26f98e5106b5116425ca455d97a5f30e8673672c18bc163bec4e9ea8ccf11f00
+site_1420,Ashok Vihar,DPCC,2025,pm25_ug_m3,8760,0,8585,0,0,175,0.0,0.0,0.0,Raw_Data_2025_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,84d8d0e91d29800e53c9e052331536c0ccee88135fa630dbacff9ac81d4167af
+site_1420,Ashok Vihar,DPCC,2025,pm10_ug_m3,8760,0,8589,0,0,171,0.0,0.0,0.0,Raw_Data_2025_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,84d8d0e91d29800e53c9e052331536c0ccee88135fa630dbacff9ac81d4167af
+site_1420,Ashok Vihar,DPCC,2026,pm25_ug_m3,4344,0,4282,0,0,62,0.0,0.0,0.0,Raw_Data_2026_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,dd193fc1dc562e3c8020f9fb457d22359e2b92dc3ae03192ed8c9e6e6c66587f
+site_1420,Ashok Vihar,DPCC,2026,pm10_ug_m3,4344,0,4287,0,0,57,0.0,0.0,0.0,Raw_Data_2026_site_1420_ashok_vihar_delhi_dpcc_1Hr.csv,dd193fc1dc562e3c8020f9fb457d22359e2b92dc3ae03192ed8c9e6e6c66587f
+site_1435,Vivek Vihar,DPCC,2019,pm25_ug_m3,8760,0,8498,0,0,262,0.0,0.0,0.0,Raw_Data_2019_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,88f84d14d28bd777973c1209b0683697b086e47d0e13b43f0dcd706ec4220166
+site_1435,Vivek Vihar,DPCC,2019,pm10_ug_m3,8760,0,8176,0,0,584,0.0,0.0,0.0,Raw_Data_2019_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,88f84d14d28bd777973c1209b0683697b086e47d0e13b43f0dcd706ec4220166
+site_1435,Vivek Vihar,DPCC,2020,pm25_ug_m3,8784,0,8612,0,0,172,0.0,0.0,0.0,Raw_Data_2020_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,dd64425b0eea4457d6bde147b2558614311954e37295fff1c717aec51d2f38d6
+site_1435,Vivek Vihar,DPCC,2020,pm10_ug_m3,8784,0,7902,0,0,882,0.0,0.0,0.0,Raw_Data_2020_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,dd64425b0eea4457d6bde147b2558614311954e37295fff1c717aec51d2f38d6
+site_1435,Vivek Vihar,DPCC,2021,pm25_ug_m3,8760,0,8037,0,0,723,0.0,0.0,0.0,Raw_Data_2021_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,fc95797c536a809c6a3653c68f81fa39d2e8eb8e20b498baff248f848ab0229a
+site_1435,Vivek Vihar,DPCC,2021,pm10_ug_m3,8760,0,7957,0,0,803,0.0,0.0,0.0,Raw_Data_2021_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,fc95797c536a809c6a3653c68f81fa39d2e8eb8e20b498baff248f848ab0229a
+site_1435,Vivek Vihar,DPCC,2022,pm25_ug_m3,8760,0,8275,0,0,485,0.0,0.0,0.0,Raw_Data_2022_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,1d24fd112265d4d3ddcf0afba479e36cab034de1065977a819154406369c312f
+site_1435,Vivek Vihar,DPCC,2022,pm10_ug_m3,8760,0,8446,0,0,314,0.0,0.0,0.0,Raw_Data_2022_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,1d24fd112265d4d3ddcf0afba479e36cab034de1065977a819154406369c312f
+site_1435,Vivek Vihar,DPCC,2023,pm25_ug_m3,8760,0,8290,0,0,470,0.0,0.0,0.0,Raw_Data_2023_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,4f943288b1be254bf1d31ad0f01482c7289ca4a9b6a97416e2e5ea3f65375a29
+site_1435,Vivek Vihar,DPCC,2023,pm10_ug_m3,8760,0,8301,0,0,459,0.0,0.0,0.0,Raw_Data_2023_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,4f943288b1be254bf1d31ad0f01482c7289ca4a9b6a97416e2e5ea3f65375a29
+site_1435,Vivek Vihar,DPCC,2024,pm25_ug_m3,8784,0,8479,0,0,305,0.0,0.0,0.0,Raw_Data_2024_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,cb8ae104aa0f22121552bddabfbd69beaf6223671c6d8a41e42a62e7fbd3ce14
+site_1435,Vivek Vihar,DPCC,2024,pm10_ug_m3,8784,0,8532,0,0,252,0.0,0.0,0.0,Raw_Data_2024_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,cb8ae104aa0f22121552bddabfbd69beaf6223671c6d8a41e42a62e7fbd3ce14
+site_1435,Vivek Vihar,DPCC,2025,pm25_ug_m3,8760,0,8472,0,0,288,0.0,0.0,0.0,Raw_Data_2025_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,f28deca41d3acfde4b8b3264c8b40bd88bca6cc3738d63ccb77c71b23e6b1367
+site_1435,Vivek Vihar,DPCC,2025,pm10_ug_m3,8760,0,8468,0,0,292,0.0,0.0,0.0,Raw_Data_2025_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,f28deca41d3acfde4b8b3264c8b40bd88bca6cc3738d63ccb77c71b23e6b1367
+site_1435,Vivek Vihar,DPCC,2026,pm25_ug_m3,4344,0,4270,0,0,74,0.0,0.0,0.0,Raw_Data_2026_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,d1f8a2fbac82a08663fe37388cb22cfa9aee3587d5d9b0215b0b974b3906cf4a
+site_1435,Vivek Vihar,DPCC,2026,pm10_ug_m3,4344,0,4228,0,0,116,0.0,0.0,0.0,Raw_Data_2026_site_1435_vivek_vihar_delhi_dpcc_1Hr.csv,d1f8a2fbac82a08663fe37388cb22cfa9aee3587d5d9b0215b0b974b3906cf4a
+site_1427,Najafgarh,DPCC,2019,pm25_ug_m3,8760,0,8317,0,0,443,0.0,0.0,0.0,Raw_Data_2019_site_1427_najafgarh_delhi_dpcc_1Hr.csv,3a7ff3e473a67f802212ca8e1623f5e13d642e22023a1f2d8cf76fc7580d1020
+site_1427,Najafgarh,DPCC,2019,pm10_ug_m3,8760,0,8128,0,0,632,0.0,0.0,0.0,Raw_Data_2019_site_1427_najafgarh_delhi_dpcc_1Hr.csv,3a7ff3e473a67f802212ca8e1623f5e13d642e22023a1f2d8cf76fc7580d1020
+site_1427,Najafgarh,DPCC,2020,pm25_ug_m3,8784,0,7843,0,0,941,0.0,0.0,0.0,Raw_Data_2020_site_1427_najafgarh_delhi_dpcc_1Hr.csv,498bde1b24291a8a1bdcedaa6186694de9bd71282d58dab05d558fa90bb12e34
+site_1427,Najafgarh,DPCC,2020,pm10_ug_m3,8784,0,7824,0,0,960,0.0,0.0,0.0,Raw_Data_2020_site_1427_najafgarh_delhi_dpcc_1Hr.csv,498bde1b24291a8a1bdcedaa6186694de9bd71282d58dab05d558fa90bb12e34
+site_1427,Najafgarh,DPCC,2021,pm25_ug_m3,8760,0,8294,0,0,466,0.0,0.0,0.0,Raw_Data_2021_site_1427_najafgarh_delhi_dpcc_1Hr.csv,7a4c4aeded2c9b256986a44ed52e0d76eb8e1436e60cf89e44f05308737bc9b6
+site_1427,Najafgarh,DPCC,2021,pm10_ug_m3,8760,0,8266,0,0,494,0.0,0.0,0.0,Raw_Data_2021_site_1427_najafgarh_delhi_dpcc_1Hr.csv,7a4c4aeded2c9b256986a44ed52e0d76eb8e1436e60cf89e44f05308737bc9b6
+site_1427,Najafgarh,DPCC,2022,pm25_ug_m3,8760,0,8103,0,0,657,0.0,0.0,0.0,Raw_Data_2022_site_1427_najafgarh_delhi_dpcc_1Hr.csv,8a2914241499e4057bfb5fda7f2ded680b4e9994782daecac910b14abdefc95c
+site_1427,Najafgarh,DPCC,2022,pm10_ug_m3,8760,0,8151,0,0,609,0.0,0.0,0.0,Raw_Data_2022_site_1427_najafgarh_delhi_dpcc_1Hr.csv,8a2914241499e4057bfb5fda7f2ded680b4e9994782daecac910b14abdefc95c
+site_1427,Najafgarh,DPCC,2023,pm25_ug_m3,8760,0,8316,0,0,444,0.0,0.0,0.0,Raw_Data_2023_site_1427_najafgarh_delhi_dpcc_1Hr.csv,ddad92d33c9cdc1e498542dd13df3260e6d64de44e809186bdc2f95fbabe0967
+site_1427,Najafgarh,DPCC,2023,pm10_ug_m3,8760,0,8344,0,0,416,0.0,0.0,0.0,Raw_Data_2023_site_1427_najafgarh_delhi_dpcc_1Hr.csv,ddad92d33c9cdc1e498542dd13df3260e6d64de44e809186bdc2f95fbabe0967
+site_1427,Najafgarh,DPCC,2024,pm25_ug_m3,8784,0,8260,0,0,524,0.0,0.0,0.0,Raw_Data_2024_site_1427_najafgarh_delhi_dpcc_1Hr.csv,662f769665d358d555c003771024c154c9ed3b626f937873515d8e8ac6e09054
+site_1427,Najafgarh,DPCC,2024,pm10_ug_m3,8784,0,8325,0,0,459,0.0,0.0,0.0,Raw_Data_2024_site_1427_najafgarh_delhi_dpcc_1Hr.csv,662f769665d358d555c003771024c154c9ed3b626f937873515d8e8ac6e09054
+site_1434,Wazirpur,DPCC,2019,pm25_ug_m3,8760,0,8612,0,0,148,0.0,0.0,0.0,Raw_Data_2019_site_1434_wazirpur_delhi_dpcc_1Hr.csv,778ce361d81abd9908a81544f33fa1a89d5a2d8ef8c377628041c4ca5ea60b8c
+site_1434,Wazirpur,DPCC,2019,pm10_ug_m3,8760,0,8411,0,0,349,0.0,0.0,0.0,Raw_Data_2019_site_1434_wazirpur_delhi_dpcc_1Hr.csv,778ce361d81abd9908a81544f33fa1a89d5a2d8ef8c377628041c4ca5ea60b8c
+site_1434,Wazirpur,DPCC,2020,pm25_ug_m3,8784,0,8465,0,0,319,0.0,0.0,0.0,Raw_Data_2020_site_1434_wazirpur_delhi_dpcc_1Hr.csv,e500e05ddd5d7c8ae42c70d8e1d5a8177c96d96a7afef2082e0a5aa20ee88eba
+site_1434,Wazirpur,DPCC,2020,pm10_ug_m3,8784,0,8408,0,0,376,0.0,0.0,0.0,Raw_Data_2020_site_1434_wazirpur_delhi_dpcc_1Hr.csv,e500e05ddd5d7c8ae42c70d8e1d5a8177c96d96a7afef2082e0a5aa20ee88eba
+site_1427,Najafgarh,DPCC,2025,pm25_ug_m3,8760,0,8276,0,0,484,0.0,0.0,0.0,Raw_Data_2025_site_1427_najafgarh_delhi_dpcc_1Hr.csv,130fa586fdc5f0c636df166fa50cb5327d3581aaf7c104de0d7f1bf2c8368528
+site_1427,Najafgarh,DPCC,2025,pm10_ug_m3,8760,0,8362,0,0,398,0.0,0.0,0.0,Raw_Data_2025_site_1427_najafgarh_delhi_dpcc_1Hr.csv,130fa586fdc5f0c636df166fa50cb5327d3581aaf7c104de0d7f1bf2c8368528
+site_1427,Najafgarh,DPCC,2026,pm25_ug_m3,4344,0,4172,0,0,172,0.0,0.0,0.0,Raw_Data_2026_site_1427_najafgarh_delhi_dpcc_1Hr.csv,cdd299b8eb3b2129b97d8c5c10bbd2744c3afff370281a5552c6c33afe0c24fd
+site_1427,Najafgarh,DPCC,2026,pm10_ug_m3,4344,0,4174,0,0,170,0.0,0.0,0.0,Raw_Data_2026_site_1427_najafgarh_delhi_dpcc_1Hr.csv,cdd299b8eb3b2129b97d8c5c10bbd2744c3afff370281a5552c6c33afe0c24fd
+site_1434,Wazirpur,DPCC,2021,pm25_ug_m3,8760,0,7991,0,0,769,0.0,0.0,0.0,Raw_Data_2021_site_1434_wazirpur_delhi_dpcc_1Hr.csv,534a167e64065d50a9e1e4457186b9b40874677d752e8fa061845b4e6e0bb569
+site_1434,Wazirpur,DPCC,2021,pm10_ug_m3,8760,0,6434,0,0,2326,0.0,0.0,0.0,Raw_Data_2021_site_1434_wazirpur_delhi_dpcc_1Hr.csv,534a167e64065d50a9e1e4457186b9b40874677d752e8fa061845b4e6e0bb569
+site_1434,Wazirpur,DPCC,2022,pm25_ug_m3,8760,0,8479,0,0,281,0.0,0.0,0.0,Raw_Data_2022_site_1434_wazirpur_delhi_dpcc_1Hr.csv,211139887d4ce5e173bce49f02e60922ab6e34b0125bd73090fb095df641de90
+site_1434,Wazirpur,DPCC,2022,pm10_ug_m3,8760,0,8456,0,0,304,0.0,0.0,0.0,Raw_Data_2022_site_1434_wazirpur_delhi_dpcc_1Hr.csv,211139887d4ce5e173bce49f02e60922ab6e34b0125bd73090fb095df641de90
+site_1434,Wazirpur,DPCC,2023,pm25_ug_m3,8760,0,8373,0,0,387,0.0,0.0,0.0,Raw_Data_2023_site_1434_wazirpur_delhi_dpcc_1Hr.csv,6996ac155470f1384a4dfe72cf8d1d6d504702ce2e7e4579f87a87628e291515
+site_1434,Wazirpur,DPCC,2023,pm10_ug_m3,8760,0,8398,0,0,362,0.0,0.0,0.0,Raw_Data_2023_site_1434_wazirpur_delhi_dpcc_1Hr.csv,6996ac155470f1384a4dfe72cf8d1d6d504702ce2e7e4579f87a87628e291515
+site_1434,Wazirpur,DPCC,2024,pm25_ug_m3,8784,0,8570,0,0,214,0.0,0.0,0.0,Raw_Data_2024_site_1434_wazirpur_delhi_dpcc_1Hr.csv,0608760811d83c8270666888a6604e8144d75c1e2389ca58787df23bd02ee3aa
+site_1434,Wazirpur,DPCC,2024,pm10_ug_m3,8784,0,8584,0,0,200,0.0,0.0,0.0,Raw_Data_2024_site_1434_wazirpur_delhi_dpcc_1Hr.csv,0608760811d83c8270666888a6604e8144d75c1e2389ca58787df23bd02ee3aa
+site_1434,Wazirpur,DPCC,2025,pm25_ug_m3,8760,0,8604,0,0,156,0.0,0.0,0.0,Raw_Data_2025_site_1434_wazirpur_delhi_dpcc_1Hr.csv,ae417c36a2eb63dd35c3903a692341d943926cc86c3f0745448fedfdcd679aca
+site_1434,Wazirpur,DPCC,2025,pm10_ug_m3,8760,0,8574,0,0,186,0.0,0.0,0.0,Raw_Data_2025_site_1434_wazirpur_delhi_dpcc_1Hr.csv,ae417c36a2eb63dd35c3903a692341d943926cc86c3f0745448fedfdcd679aca
+site_1434,Wazirpur,DPCC,2026,pm25_ug_m3,4344,0,4282,0,0,62,0.0,0.0,0.0,Raw_Data_2026_site_1434_wazirpur_delhi_dpcc_1Hr.csv,9961115d8b4fa914957cdeec51fece0d00da294df657b57bb186002e2ff16e47
+site_1434,Wazirpur,DPCC,2026,pm10_ug_m3,4344,0,4292,0,0,52,0.0,0.0,0.0,Raw_Data_2026_site_1434_wazirpur_delhi_dpcc_1Hr.csv,9961115d8b4fa914957cdeec51fece0d00da294df657b57bb186002e2ff16e47
+site_105,North Campus DU,IITM,2019,pm25_ug_m3,8760,0,7376,0,0,1384,0.0,0.0,0.0,Raw_Data_2019_site_105_north_campus_du_delhi_iitm_1Hr.csv,95faae9a56404708c9d769ccf12713b52e91453f45690ccf66f6467ce403edb6
+site_105,North Campus DU,IITM,2019,pm10_ug_m3,8760,0,7402,0,0,1358,0.0,0.0,0.0,Raw_Data_2019_site_105_north_campus_du_delhi_iitm_1Hr.csv,95faae9a56404708c9d769ccf12713b52e91453f45690ccf66f6467ce403edb6
+site_105,North Campus DU,IITM,2020,pm25_ug_m3,8784,0,7688,0,0,1096,0.0,0.0,0.0,Raw_Data_2020_site_105_north_campus_du_delhi_iitm_1Hr.csv,431e7e77a09c07748bcb71b6fcb00f61734bda35f9daf427589f51d9c0cd07ea
+site_105,North Campus DU,IITM,2020,pm10_ug_m3,8784,0,7201,0,0,1583,0.0,0.0,0.0,Raw_Data_2020_site_105_north_campus_du_delhi_iitm_1Hr.csv,431e7e77a09c07748bcb71b6fcb00f61734bda35f9daf427589f51d9c0cd07ea
+site_105,North Campus DU,IITM,2021,pm25_ug_m3,8760,0,8036,0,0,724,0.0,0.0,0.0,Raw_Data_2021_site_105_north_campus_du_delhi_iitm_1Hr.csv,4f77f7b0fade8ece48169aeebfd8e3a69fedd6cded8b23c2b09a320fa80f0af7
+site_105,North Campus DU,IITM,2021,pm10_ug_m3,8760,0,8160,0,0,600,0.0,0.0,0.0,Raw_Data_2021_site_105_north_campus_du_delhi_iitm_1Hr.csv,4f77f7b0fade8ece48169aeebfd8e3a69fedd6cded8b23c2b09a320fa80f0af7
+site_105,North Campus DU,IITM,2022,pm25_ug_m3,8760,0,8490,0,0,270,0.0,0.0,0.0,Raw_Data_2022_site_105_north_campus_du_delhi_iitm_1Hr.csv,4e4c8f894f65faba4bf9552689dd3f8d4fc88291bf0a4c08792127d43237e293
+site_105,North Campus DU,IITM,2022,pm10_ug_m3,8760,0,8505,0,0,255,0.0,0.0,0.0,Raw_Data_2022_site_105_north_campus_du_delhi_iitm_1Hr.csv,4e4c8f894f65faba4bf9552689dd3f8d4fc88291bf0a4c08792127d43237e293
+site_105,North Campus DU,IITM,2023,pm25_ug_m3,8760,0,8250,0,0,510,0.0,0.0,0.0,Raw_Data_2023_site_105_north_campus_du_delhi_iitm_1Hr.csv,d17734566c0e53774728278f54f9a319190d14b9aab03b483168a42b7db56cdb
+site_105,North Campus DU,IITM,2023,pm10_ug_m3,8760,0,8301,0,0,459,0.0,0.0,0.0,Raw_Data_2023_site_105_north_campus_du_delhi_iitm_1Hr.csv,d17734566c0e53774728278f54f9a319190d14b9aab03b483168a42b7db56cdb
+site_105,North Campus DU,IITM,2024,pm25_ug_m3,8784,0,8503,0,0,281,0.0,0.0,0.0,Raw_Data_2024_site_105_north_campus_du_delhi_iitm_1Hr.csv,dd6c59b89aa8692cc99f4fc6f85885a389c08a5942d06767c99d79655c6eb817
+site_105,North Campus DU,IITM,2024,pm10_ug_m3,8784,0,8533,0,0,251,0.0,0.0,0.0,Raw_Data_2024_site_105_north_campus_du_delhi_iitm_1Hr.csv,dd6c59b89aa8692cc99f4fc6f85885a389c08a5942d06767c99d79655c6eb817
+site_108,Aya Nagar,IITM,2019,pm25_ug_m3,8760,0,8159,0,0,601,0.0,0.0,0.0,Raw_Data_2019_site_108_aya_nagar_delhi_iitm_1Hr.csv,e12bd6031a7ce59c800cdbed589726eb0fa3bc970a97c8f9f94de3b86380307f
+site_108,Aya Nagar,IITM,2019,pm10_ug_m3,8760,0,7725,0,0,1035,0.0,0.0,0.0,Raw_Data_2019_site_108_aya_nagar_delhi_iitm_1Hr.csv,e12bd6031a7ce59c800cdbed589726eb0fa3bc970a97c8f9f94de3b86380307f
+site_108,Aya Nagar,IITM,2020,pm25_ug_m3,8784,0,8344,0,0,440,0.0,0.0,0.0,Raw_Data_2020_site_108_aya_nagar_delhi_iitm_1Hr.csv,1312d538fca143de72781a9fab5b0644944268ce0d507bb88bd0511b898265c0
+site_108,Aya Nagar,IITM,2020,pm10_ug_m3,8784,0,8579,0,0,205,0.0,0.0,0.0,Raw_Data_2020_site_108_aya_nagar_delhi_iitm_1Hr.csv,1312d538fca143de72781a9fab5b0644944268ce0d507bb88bd0511b898265c0
+site_105,North Campus DU,IITM,2025,pm25_ug_m3,8760,0,8603,0,0,157,0.0,0.0,0.0,Raw_Data_2025_site_105_north_campus_du_delhi_iitm_1Hr.csv,d16dd951b7ed324a887a3de02b62dca8eda68a7611f1c8ca425cb7f60a1fc111
+site_105,North Campus DU,IITM,2025,pm10_ug_m3,8760,0,8615,0,0,145,0.0,0.0,0.0,Raw_Data_2025_site_105_north_campus_du_delhi_iitm_1Hr.csv,d16dd951b7ed324a887a3de02b62dca8eda68a7611f1c8ca425cb7f60a1fc111
+site_105,North Campus DU,IITM,2026,pm25_ug_m3,4344,0,4237,0,0,107,0.0,0.0,0.0,Raw_Data_2026_site_105_north_campus_du_delhi_iitm_1Hr.csv,24a702db9e061dc3652cff25f66a424d60f73b6ab09e77116145ce4700d6d83b
+site_105,North Campus DU,IITM,2026,pm10_ug_m3,4344,0,4261,0,0,83,0.0,0.0,0.0,Raw_Data_2026_site_105_north_campus_du_delhi_iitm_1Hr.csv,24a702db9e061dc3652cff25f66a424d60f73b6ab09e77116145ce4700d6d83b
+site_108,Aya Nagar,IITM,2021,pm25_ug_m3,8760,0,7984,0,0,776,0.0,0.0,0.0,Raw_Data_2021_site_108_aya_nagar_delhi_iitm_1Hr.csv,6fa684a5c51785be17ccbe0d991e50c5379b7c0173a39ce5f3a212c82f9148dd
+site_108,Aya Nagar,IITM,2021,pm10_ug_m3,8760,0,8432,0,0,328,0.0,0.0,0.0,Raw_Data_2021_site_108_aya_nagar_delhi_iitm_1Hr.csv,6fa684a5c51785be17ccbe0d991e50c5379b7c0173a39ce5f3a212c82f9148dd
+site_108,Aya Nagar,IITM,2022,pm25_ug_m3,8760,0,8118,0,0,642,0.0,0.0,0.0,Raw_Data_2022_site_108_aya_nagar_delhi_iitm_1Hr.csv,2c34f96b4765363a3f3a071a379a25cf6db3d68a8957b9fdefbad30635990f10
+site_108,Aya Nagar,IITM,2022,pm10_ug_m3,8760,0,8234,0,0,526,0.0,0.0,0.0,Raw_Data_2022_site_108_aya_nagar_delhi_iitm_1Hr.csv,2c34f96b4765363a3f3a071a379a25cf6db3d68a8957b9fdefbad30635990f10
+site_108,Aya Nagar,IITM,2023,pm25_ug_m3,8760,0,7883,0,0,877,0.0,0.0,0.0,Raw_Data_2023_site_108_aya_nagar_delhi_iitm_1Hr.csv,164682a4ace70d5ff36f744cf5e32f7d1248279343794002c7e85c08fba1c823
+site_108,Aya Nagar,IITM,2023,pm10_ug_m3,8760,0,8201,0,0,559,0.0,0.0,0.0,Raw_Data_2023_site_108_aya_nagar_delhi_iitm_1Hr.csv,164682a4ace70d5ff36f744cf5e32f7d1248279343794002c7e85c08fba1c823
+site_108,Aya Nagar,IITM,2024,pm25_ug_m3,8784,0,8558,0,0,226,0.0,0.0,0.0,Raw_Data_2024_site_108_aya_nagar_delhi_iitm_1Hr.csv,bccb629377ef763f9d530a407b87472cacb7d63903e1481cde70008111f168cf
+site_108,Aya Nagar,IITM,2024,pm10_ug_m3,8784,0,8644,0,0,140,0.0,0.0,0.0,Raw_Data_2024_site_108_aya_nagar_delhi_iitm_1Hr.csv,bccb629377ef763f9d530a407b87472cacb7d63903e1481cde70008111f168cf
+site_108,Aya Nagar,IITM,2025,pm25_ug_m3,8760,0,8449,0,0,311,0.0,0.0,0.0,Raw_Data_2025_site_108_aya_nagar_delhi_iitm_1Hr.csv,28b8ce9b52d31f730941c896bf76f9d2362bae84c5ff6b9e53f7fcf6eeb3441e
+site_108,Aya Nagar,IITM,2025,pm10_ug_m3,8760,0,8616,0,0,144,0.0,0.0,0.0,Raw_Data_2025_site_108_aya_nagar_delhi_iitm_1Hr.csv,28b8ce9b52d31f730941c896bf76f9d2362bae84c5ff6b9e53f7fcf6eeb3441e
+site_108,Aya Nagar,IITM,2026,pm25_ug_m3,4344,0,3851,0,0,493,0.0,0.0,0.0,Raw_Data_2026_site_108_aya_nagar_delhi_iitm_1Hr.csv,f2cf611a9e8d2a3029d90601fe524fb75c4405ecf1310bee0913affd26b03185
+site_108,Aya Nagar,IITM,2026,pm10_ug_m3,4344,0,3803,0,0,541,0.0,0.0,0.0,Raw_Data_2026_site_108_aya_nagar_delhi_iitm_1Hr.csv,f2cf611a9e8d2a3029d90601fe524fb75c4405ecf1310bee0913affd26b03185
+site_122,Mandir Marg,DPCC,2019,pm25_ug_m3,8760,0,8473,0,0,287,0.0,0.0,0.0,Raw_Data_2019_site_122_mandir_marg_delhi_dpcc_1Hr.csv,488c59e378171fafd5b5703e08105846e2cebeb0bde0314f3281e09985fbfe67
+site_122,Mandir Marg,DPCC,2019,pm10_ug_m3,8760,0,8640,0,0,120,0.0,0.0,0.0,Raw_Data_2019_site_122_mandir_marg_delhi_dpcc_1Hr.csv,488c59e378171fafd5b5703e08105846e2cebeb0bde0314f3281e09985fbfe67
+site_122,Mandir Marg,DPCC,2020,pm25_ug_m3,8784,0,8157,0,0,627,0.0,0.0,0.0,Raw_Data_2020_site_122_mandir_marg_delhi_dpcc_1Hr.csv,9e3176ddbeac9a34c287153e554709acd08b817a92caa2c2a1d52ee0fd007196
+site_122,Mandir Marg,DPCC,2020,pm10_ug_m3,8784,0,8193,0,0,591,0.0,0.0,0.0,Raw_Data_2020_site_122_mandir_marg_delhi_dpcc_1Hr.csv,9e3176ddbeac9a34c287153e554709acd08b817a92caa2c2a1d52ee0fd007196
+site_122,Mandir Marg,DPCC,2021,pm25_ug_m3,8760,0,8457,0,0,303,0.0,0.0,0.0,Raw_Data_2021_site_122_mandir_marg_delhi_dpcc_1Hr.csv,77d640d72c7feeb3ffbc6ea4d4c75cf51db8f0a68eea6c48a6536d7acbcbd174
+site_122,Mandir Marg,DPCC,2021,pm10_ug_m3,8760,0,8436,0,0,324,0.0,0.0,0.0,Raw_Data_2021_site_122_mandir_marg_delhi_dpcc_1Hr.csv,77d640d72c7feeb3ffbc6ea4d4c75cf51db8f0a68eea6c48a6536d7acbcbd174
+site_122,Mandir Marg,DPCC,2022,pm25_ug_m3,8760,0,8334,0,0,426,0.0,0.0,0.0,Raw_Data_2022_site_122_mandir_marg_delhi_dpcc_1Hr.csv,952e3c981b9a80793b29a9d00df9c363650491225d23bc71389b01413a5004b5
+site_122,Mandir Marg,DPCC,2022,pm10_ug_m3,8760,0,8481,0,0,279,0.0,0.0,0.0,Raw_Data_2022_site_122_mandir_marg_delhi_dpcc_1Hr.csv,952e3c981b9a80793b29a9d00df9c363650491225d23bc71389b01413a5004b5
+site_122,Mandir Marg,DPCC,2023,pm25_ug_m3,8760,0,8323,0,0,437,0.0,0.0,0.0,Raw_Data_2023_site_122_mandir_marg_delhi_dpcc_1Hr.csv,716628005136c8f7ff28ecbbfe23de0e323b74e927f55ffd296f626dfb5a7a03
+site_122,Mandir Marg,DPCC,2023,pm10_ug_m3,8760,0,8319,0,0,441,0.0,0.0,0.0,Raw_Data_2023_site_122_mandir_marg_delhi_dpcc_1Hr.csv,716628005136c8f7ff28ecbbfe23de0e323b74e927f55ffd296f626dfb5a7a03
+site_122,Mandir Marg,DPCC,2024,pm25_ug_m3,8784,0,7243,0,0,1541,0.0,0.0,0.0,Raw_Data_2024_site_122_mandir_marg_delhi_dpcc_1Hr.csv,0c75d1914900f878ff0a474674c7b23c4c3db05465701c2e9894501a5d8f95bd
+site_122,Mandir Marg,DPCC,2024,pm10_ug_m3,8784,0,7576,0,0,1208,0.0,0.0,0.0,Raw_Data_2024_site_122_mandir_marg_delhi_dpcc_1Hr.csv,0c75d1914900f878ff0a474674c7b23c4c3db05465701c2e9894501a5d8f95bd
+site_103,CRRI Mathura Road,IITM,2019,pm25_ug_m3,8760,0,8515,0,0,245,0.0,0.0,0.0,Raw_Data_2019_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,199b3a00e91c56f04f9297917f822b1bb224f56b9d9e44035ba8ef588bb32554
+site_103,CRRI Mathura Road,IITM,2019,pm10_ug_m3,8760,0,8612,0,0,148,0.0,0.0,0.0,Raw_Data_2019_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,199b3a00e91c56f04f9297917f822b1bb224f56b9d9e44035ba8ef588bb32554
+site_103,CRRI Mathura Road,IITM,2020,pm25_ug_m3,8784,0,8738,0,0,46,0.0,0.0,0.0,Raw_Data_2020_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,4bf34160d38b1c5c93c7cd820315903b880066017a5e0fbf5e601377c81d45f8
+site_103,CRRI Mathura Road,IITM,2020,pm10_ug_m3,8784,0,8709,0,0,75,0.0,0.0,0.0,Raw_Data_2020_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,4bf34160d38b1c5c93c7cd820315903b880066017a5e0fbf5e601377c81d45f8
+site_122,Mandir Marg,DPCC,2025,pm25_ug_m3,8760,0,8040,0,0,720,0.0,0.0,0.0,Raw_Data_2025_site_122_mandir_marg_delhi_dpcc_1Hr.csv,20fc799048f4ec8fac38e9e2523308c8a0da4185885c9063f629695d3189875f
+site_122,Mandir Marg,DPCC,2025,pm10_ug_m3,8760,0,8199,0,0,561,0.0,0.0,0.0,Raw_Data_2025_site_122_mandir_marg_delhi_dpcc_1Hr.csv,20fc799048f4ec8fac38e9e2523308c8a0da4185885c9063f629695d3189875f
+site_122,Mandir Marg,DPCC,2026,pm25_ug_m3,4344,0,3818,0,0,526,0.0,0.0,0.0,Raw_Data_2026_site_122_mandir_marg_delhi_dpcc_1Hr.csv,d0bbc6c6dd5c182b1f8cb6ae272a2a5023a6b7f982f842e0036a58454109ba60
+site_122,Mandir Marg,DPCC,2026,pm10_ug_m3,4344,0,4132,0,0,212,0.0,0.0,0.0,Raw_Data_2026_site_122_mandir_marg_delhi_dpcc_1Hr.csv,d0bbc6c6dd5c182b1f8cb6ae272a2a5023a6b7f982f842e0036a58454109ba60
+site_103,CRRI Mathura Road,IITM,2021,pm25_ug_m3,8760,0,8480,0,0,280,0.0,0.0,0.0,Raw_Data_2021_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,1498dab781f6e505bf32867e72276e549d77512f0073b6dddcb815155636ac44
+site_103,CRRI Mathura Road,IITM,2021,pm10_ug_m3,8760,0,7121,0,0,1639,0.0,0.0,0.0,Raw_Data_2021_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,1498dab781f6e505bf32867e72276e549d77512f0073b6dddcb815155636ac44
+site_103,CRRI Mathura Road,IITM,2022,pm25_ug_m3,8760,0,8530,0,0,230,0.0,0.0,0.0,Raw_Data_2022_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,264eb79b2d65290731597ac379351d217ad0156ecbdc122aff63d8004a18b33d
+site_103,CRRI Mathura Road,IITM,2022,pm10_ug_m3,8760,0,8462,0,0,298,0.0,0.0,0.0,Raw_Data_2022_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,264eb79b2d65290731597ac379351d217ad0156ecbdc122aff63d8004a18b33d
+site_103,CRRI Mathura Road,IITM,2023,pm25_ug_m3,8760,0,8158,0,0,602,0.0,0.0,0.0,Raw_Data_2023_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,3bdc603215d5ebd8c0c06963b2ea80c9f2bc34f6c264d472b0f4606949634b95
+site_103,CRRI Mathura Road,IITM,2023,pm10_ug_m3,8760,0,8021,0,0,739,0.0,0.0,0.0,Raw_Data_2023_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,3bdc603215d5ebd8c0c06963b2ea80c9f2bc34f6c264d472b0f4606949634b95
+site_103,CRRI Mathura Road,IITM,2024,pm25_ug_m3,8784,0,6908,0,0,1876,0.0,0.0,0.0,Raw_Data_2024_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,3f33d01be8947bf929c07964e91a75a5a5c2f7cf5870655d631511d5fa8c575d
+site_103,CRRI Mathura Road,IITM,2024,pm10_ug_m3,8784,0,6954,0,0,1830,0.0,0.0,0.0,Raw_Data_2024_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,3f33d01be8947bf929c07964e91a75a5a5c2f7cf5870655d631511d5fa8c575d
+site_103,CRRI Mathura Road,IITM,2025,pm25_ug_m3,8760,0,8565,0,0,195,0.0,0.0,0.0,Raw_Data_2025_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,6e30781a1aa934af23f2d8b5b4e85df65d0932305279e232f7eee54189c4c63c
+site_103,CRRI Mathura Road,IITM,2025,pm10_ug_m3,8760,0,8587,0,0,173,0.0,0.0,0.0,Raw_Data_2025_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,6e30781a1aa934af23f2d8b5b4e85df65d0932305279e232f7eee54189c4c63c
+site_103,CRRI Mathura Road,IITM,2026,pm25_ug_m3,4344,0,4230,0,0,114,0.0,0.0,0.0,Raw_Data_2026_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,39610ad54d3b7a56d179a27b6f5703334eb7e1792290dbf0b41db0848dcef15c
+site_103,CRRI Mathura Road,IITM,2026,pm10_ug_m3,4344,0,4284,0,0,60,0.0,0.0,0.0,Raw_Data_2026_site_103_crri_mathura_road_delhi_iitm_1Hr.csv,39610ad54d3b7a56d179a27b6f5703334eb7e1792290dbf0b41db0848dcef15c
+site_124,R K Puram,DPCC,2019,pm25_ug_m3,8760,0,7155,0,0,1605,0.0,0.0,0.0,Raw_Data_2019_site_124_r_k_puram_delhi_dpcc_1Hr.csv,52bc086f8286a78cec6f8bc10551b1592ccd677cced8ff6340682e9e2b51a430
+site_124,R K Puram,DPCC,2019,pm10_ug_m3,8760,0,8037,0,0,723,0.0,0.0,0.0,Raw_Data_2019_site_124_r_k_puram_delhi_dpcc_1Hr.csv,52bc086f8286a78cec6f8bc10551b1592ccd677cced8ff6340682e9e2b51a430
+site_124,R K Puram,DPCC,2020,pm25_ug_m3,8784,0,8044,0,0,740,0.0,0.0,0.0,Raw_Data_2020_site_124_r_k_puram_delhi_dpcc_1Hr.csv,49ab70076a6d65f19441eb9cb80e510318b851ef98d2ddc5fe355b28c3c88438
+site_124,R K Puram,DPCC,2020,pm10_ug_m3,8784,0,8307,0,0,477,0.0,0.0,0.0,Raw_Data_2020_site_124_r_k_puram_delhi_dpcc_1Hr.csv,49ab70076a6d65f19441eb9cb80e510318b851ef98d2ddc5fe355b28c3c88438
+site_124,R K Puram,DPCC,2021,pm25_ug_m3,8760,0,8137,0,0,623,0.0,0.0,0.0,Raw_Data_2021_site_124_r_k_puram_delhi_dpcc_1Hr.csv,1f0b8224445ba4ad0d7a8e9d144fc1604a8e528a4b404c94ad514a46f2ff83b7
+site_124,R K Puram,DPCC,2021,pm10_ug_m3,8760,0,8295,0,0,465,0.0,0.0,0.0,Raw_Data_2021_site_124_r_k_puram_delhi_dpcc_1Hr.csv,1f0b8224445ba4ad0d7a8e9d144fc1604a8e528a4b404c94ad514a46f2ff83b7
+site_124,R K Puram,DPCC,2022,pm25_ug_m3,8760,0,8547,0,0,213,0.0,0.0,0.0,Raw_Data_2022_site_124_r_k_puram_delhi_dpcc_1Hr.csv,897be5ba2d4351c7e46b05f40471c031490538eaeb4c29d1390ad0368848a29d
+site_124,R K Puram,DPCC,2022,pm10_ug_m3,8760,0,8576,0,0,184,0.0,0.0,0.0,Raw_Data_2022_site_124_r_k_puram_delhi_dpcc_1Hr.csv,897be5ba2d4351c7e46b05f40471c031490538eaeb4c29d1390ad0368848a29d
+site_124,R K Puram,DPCC,2023,pm25_ug_m3,8760,0,8361,0,0,399,0.0,0.0,0.0,Raw_Data_2023_site_124_r_k_puram_delhi_dpcc_1Hr.csv,1aca4024e1fd5691963c425177423b8a380a803819bd3c4481cca7995449eaf7
+site_124,R K Puram,DPCC,2023,pm10_ug_m3,8760,0,8222,0,0,538,0.0,0.0,0.0,Raw_Data_2023_site_124_r_k_puram_delhi_dpcc_1Hr.csv,1aca4024e1fd5691963c425177423b8a380a803819bd3c4481cca7995449eaf7
+site_124,R K Puram,DPCC,2024,pm25_ug_m3,8784,0,8349,0,0,435,0.0,0.0,0.0,Raw_Data_2024_site_124_r_k_puram_delhi_dpcc_1Hr.csv,6cd7c9f73942a117eee60ecabb1733637c42db627ff51a2cd0a670615df17877
+site_124,R K Puram,DPCC,2024,pm10_ug_m3,8784,0,8326,0,0,458,0.0,0.0,0.0,Raw_Data_2024_site_124_r_k_puram_delhi_dpcc_1Hr.csv,6cd7c9f73942a117eee60ecabb1733637c42db627ff51a2cd0a670615df17877
+site_106,IGI Airport (T3),IITM,2019,pm25_ug_m3,8760,0,7742,0,0,1018,0.0,0.0,0.0,Raw_Data_2019_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,6978e81c355d034f8270c3bc3d2892de77b86ab793a60cfddcff0d18e8cd0264
+site_106,IGI Airport (T3),IITM,2019,pm10_ug_m3,8760,0,7806,0,0,954,0.0,0.0,0.0,Raw_Data_2019_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,6978e81c355d034f8270c3bc3d2892de77b86ab793a60cfddcff0d18e8cd0264
+site_124,R K Puram,DPCC,2025,pm25_ug_m3,8760,0,8358,0,0,402,0.0,0.0,0.0,Raw_Data_2025_site_124_r_k_puram_delhi_dpcc_1Hr.csv,983f2658bb6a08daac82ce0c4c14c451ca0f10ac1bc0941b66fd7562a7d2903a
+site_124,R K Puram,DPCC,2025,pm10_ug_m3,8760,0,8246,0,0,514,0.0,0.0,0.0,Raw_Data_2025_site_124_r_k_puram_delhi_dpcc_1Hr.csv,983f2658bb6a08daac82ce0c4c14c451ca0f10ac1bc0941b66fd7562a7d2903a
+site_124,R K Puram,DPCC,2026,pm25_ug_m3,4344,0,4267,0,0,77,0.0,0.0,0.0,Raw_Data_2026_site_124_r_k_puram_delhi_dpcc_1Hr.csv,a3597f8626368e48db14d14f525ebd653b77fe0a9f8082f8ea32bb8eb6ea94dd
+site_124,R K Puram,DPCC,2026,pm10_ug_m3,4344,0,4228,0,0,116,0.0,0.0,0.0,Raw_Data_2026_site_124_r_k_puram_delhi_dpcc_1Hr.csv,a3597f8626368e48db14d14f525ebd653b77fe0a9f8082f8ea32bb8eb6ea94dd
+site_106,IGI Airport (T3),IITM,2020,pm25_ug_m3,8784,0,8659,0,0,125,0.0,0.0,0.0,Raw_Data_2020_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,f8ab196a39b62c3ccbb1197249dd5aac3042446316b78eeac7b2e1c85c67fadf
+site_106,IGI Airport (T3),IITM,2020,pm10_ug_m3,8784,0,8524,0,0,260,0.0,0.0,0.0,Raw_Data_2020_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,f8ab196a39b62c3ccbb1197249dd5aac3042446316b78eeac7b2e1c85c67fadf
+site_106,IGI Airport (T3),IITM,2021,pm25_ug_m3,8760,0,5443,0,0,3317,0.0,0.0,0.0,Raw_Data_2021_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,1a4d16d23cb4da296b98afc5bb65b1da616113f0818ccde6fca22862413be6a2
+site_106,IGI Airport (T3),IITM,2021,pm10_ug_m3,8760,0,5613,0,0,3147,0.0,0.0,0.0,Raw_Data_2021_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,1a4d16d23cb4da296b98afc5bb65b1da616113f0818ccde6fca22862413be6a2
+site_106,IGI Airport (T3),IITM,2022,pm25_ug_m3,8760,0,8580,0,0,180,0.0,0.0,0.0,Raw_Data_2022_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,70840a28253bfa36e47e38712e5fc5ce331352a14bb04af7e65beffade3c2b4d
+site_106,IGI Airport (T3),IITM,2022,pm10_ug_m3,8760,0,8599,0,0,161,0.0,0.0,0.0,Raw_Data_2022_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,70840a28253bfa36e47e38712e5fc5ce331352a14bb04af7e65beffade3c2b4d
+site_106,IGI Airport (T3),IITM,2023,pm25_ug_m3,8760,0,8642,0,0,118,0.0,0.0,0.0,Raw_Data_2023_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,944f6fac2fa16732ad2b258ef72c2089e081224ac9bcae407b028f6546e2e3b8
+site_106,IGI Airport (T3),IITM,2023,pm10_ug_m3,8760,0,8710,0,0,50,0.0,0.0,0.0,Raw_Data_2023_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,944f6fac2fa16732ad2b258ef72c2089e081224ac9bcae407b028f6546e2e3b8
+site_106,IGI Airport (T3),IITM,2024,pm25_ug_m3,8784,0,8711,0,0,73,0.0,0.0,0.0,Raw_Data_2024_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,d1bf4cf25916019fc3377a59071097dbb430675ad5a82951fe94934f1c4368f0
+site_106,IGI Airport (T3),IITM,2024,pm10_ug_m3,8784,0,8697,0,0,87,0.0,0.0,0.0,Raw_Data_2024_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,d1bf4cf25916019fc3377a59071097dbb430675ad5a82951fe94934f1c4368f0
+site_106,IGI Airport (T3),IITM,2025,pm25_ug_m3,8760,0,7593,0,0,1167,0.0,0.0,0.0,Raw_Data_2025_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,0ceb49a3521dee0b160b4dfb70e5f7f80108cc05ec0f3a7ef042ca13356115ba
+site_106,IGI Airport (T3),IITM,2025,pm10_ug_m3,8760,0,7602,0,0,1158,0.0,0.0,0.0,Raw_Data_2025_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,0ceb49a3521dee0b160b4dfb70e5f7f80108cc05ec0f3a7ef042ca13356115ba
+site_106,IGI Airport (T3),IITM,2026,pm25_ug_m3,4344,0,4310,0,0,34,0.0,0.0,0.0,Raw_Data_2026_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,88659c4478ef95bd78572638325dcedf041eeb7caed4e0a7d215e47aa93360c8
+site_106,IGI Airport (T3),IITM,2026,pm10_ug_m3,4344,0,4317,0,0,27,0.0,0.0,0.0,Raw_Data_2026_site_106_igi_airport_t3_delhi_iitm_1Hr.csv,88659c4478ef95bd78572638325dcedf041eeb7caed4e0a7d215e47aa93360c8
+site_119,Sirifort,CPCB,2019,pm25_ug_m3,8760,0,8387,0,0,373,0.0,0.0,0.0,Raw_Data_2019_site_119_sirifort_delhi_cpcb_1Hr.csv,fea31c9bb39352fc6e5db29e2e0bd41e888f748a40c50e5317c231ed90e157a5
+site_119,Sirifort,CPCB,2019,pm10_ug_m3,8760,0,8412,0,0,348,0.0,0.0,0.0,Raw_Data_2019_site_119_sirifort_delhi_cpcb_1Hr.csv,fea31c9bb39352fc6e5db29e2e0bd41e888f748a40c50e5317c231ed90e157a5
+site_119,Sirifort,CPCB,2020,pm25_ug_m3,8784,0,8375,0,0,409,0.0,0.0,0.0,Raw_Data_2020_site_119_sirifort_delhi_cpcb_1Hr.csv,e9932fa91ab5cc08dec603680a131cf8d32f90d99013ca35dde510e6cbe8fc05
+site_119,Sirifort,CPCB,2020,pm10_ug_m3,8784,0,8419,0,0,365,0.0,0.0,0.0,Raw_Data_2020_site_119_sirifort_delhi_cpcb_1Hr.csv,e9932fa91ab5cc08dec603680a131cf8d32f90d99013ca35dde510e6cbe8fc05
+site_119,Sirifort,CPCB,2021,pm25_ug_m3,8760,0,8173,0,0,587,0.0,0.0,0.0,Raw_Data_2021_site_119_sirifort_delhi_cpcb_1Hr.csv,2096902a8e231d589ad303f982eacc3de2a4d1a5e0a0c14aacf8680b402583c1
+site_119,Sirifort,CPCB,2021,pm10_ug_m3,8760,0,7801,0,0,959,0.0,0.0,0.0,Raw_Data_2021_site_119_sirifort_delhi_cpcb_1Hr.csv,2096902a8e231d589ad303f982eacc3de2a4d1a5e0a0c14aacf8680b402583c1
+site_119,Sirifort,CPCB,2022,pm25_ug_m3,8760,0,8128,0,0,632,0.0,0.0,0.0,Raw_Data_2022_site_119_sirifort_delhi_cpcb_1Hr.csv,51e2b143ce1de5a8f5573c2960b8b03d2f6ecf435fd13ce49a8e2082890966ab
+site_119,Sirifort,CPCB,2022,pm10_ug_m3,8760,0,8161,0,0,599,0.0,0.0,0.0,Raw_Data_2022_site_119_sirifort_delhi_cpcb_1Hr.csv,51e2b143ce1de5a8f5573c2960b8b03d2f6ecf435fd13ce49a8e2082890966ab
+site_119,Sirifort,CPCB,2023,pm25_ug_m3,8760,0,8016,0,0,744,0.0,0.0,0.0,Raw_Data_2023_site_119_sirifort_delhi_cpcb_1Hr.csv,561be1c35564bc9a90c554881a5ce14b8d2d4c32b32fe3ab8de0fe3cc0266987
+site_119,Sirifort,CPCB,2023,pm10_ug_m3,8760,0,8279,0,0,481,0.0,0.0,0.0,Raw_Data_2023_site_119_sirifort_delhi_cpcb_1Hr.csv,561be1c35564bc9a90c554881a5ce14b8d2d4c32b32fe3ab8de0fe3cc0266987
+site_119,Sirifort,CPCB,2024,pm25_ug_m3,8784,0,6199,0,0,2585,0.0,0.0,0.0,Raw_Data_2024_site_119_sirifort_delhi_cpcb_1Hr.csv,88023302661a42391b748257ea17892851eb0f676c8f7d0126feef3f0ea25b72
+site_119,Sirifort,CPCB,2024,pm10_ug_m3,8784,0,8527,0,0,257,0.0,0.0,0.0,Raw_Data_2024_site_119_sirifort_delhi_cpcb_1Hr.csv,88023302661a42391b748257ea17892851eb0f676c8f7d0126feef3f0ea25b72
+site_107,Pusa,IITM,2019,pm25_ug_m3,8760,0,8521,0,0,239,0.0,0.0,0.0,Raw_Data_2019_site_107_pusa_delhi_iitm_1Hr.csv,bb982756a969ab81aea0074820a32135d48a6d0fd38ff5aed0d8260c72bee857
+site_107,Pusa,IITM,2019,pm10_ug_m3,8760,0,8528,0,0,232,0.0,0.0,0.0,Raw_Data_2019_site_107_pusa_delhi_iitm_1Hr.csv,bb982756a969ab81aea0074820a32135d48a6d0fd38ff5aed0d8260c72bee857
+site_107,Pusa,IITM,2020,pm25_ug_m3,8784,0,7382,0,0,1402,0.0,0.0,0.0,Raw_Data_2020_site_107_pusa_delhi_iitm_1Hr.csv,a527e5e57cfd4d83aa40aed07ec004d3d0a56ea80e45053617c281ee82bcdcfb
+site_107,Pusa,IITM,2020,pm10_ug_m3,8784,0,7690,0,0,1094,0.0,0.0,0.0,Raw_Data_2020_site_107_pusa_delhi_iitm_1Hr.csv,a527e5e57cfd4d83aa40aed07ec004d3d0a56ea80e45053617c281ee82bcdcfb
+site_119,Sirifort,CPCB,2025,pm25_ug_m3,8760,0,8480,0,0,280,0.0,0.0,0.0,Raw_Data_2025_site_119_sirifort_delhi_cpcb_1Hr.csv,51365d8daf2405f29d715520d008ed9cebb286859e7d4f52c72286aa525a1cea
+site_119,Sirifort,CPCB,2025,pm10_ug_m3,8760,0,8611,0,0,149,0.0,0.0,0.0,Raw_Data_2025_site_119_sirifort_delhi_cpcb_1Hr.csv,51365d8daf2405f29d715520d008ed9cebb286859e7d4f52c72286aa525a1cea
+site_119,Sirifort,CPCB,2026,pm25_ug_m3,4344,0,4316,0,0,28,0.0,0.0,0.0,Raw_Data_2026_site_119_sirifort_delhi_cpcb_1Hr.csv,51287c8776a7d975713ba85ff487374cda63ae6349ad85cd5ebccb5236e2a9ea
+site_119,Sirifort,CPCB,2026,pm10_ug_m3,4344,0,4294,0,0,50,0.0,0.0,0.0,Raw_Data_2026_site_119_sirifort_delhi_cpcb_1Hr.csv,51287c8776a7d975713ba85ff487374cda63ae6349ad85cd5ebccb5236e2a9ea
+site_107,Pusa,IITM,2021,pm25_ug_m3,8760,0,6334,0,0,2426,0.0,0.0,0.0,Raw_Data_2021_site_107_pusa_delhi_iitm_1Hr.csv,c7824b2d992c1ca8184b9350f1494aaac4902048afc190076441790506dfc05f
+site_107,Pusa,IITM,2021,pm10_ug_m3,8760,0,6333,0,0,2427,0.0,0.0,0.0,Raw_Data_2021_site_107_pusa_delhi_iitm_1Hr.csv,c7824b2d992c1ca8184b9350f1494aaac4902048afc190076441790506dfc05f
+site_107,Pusa,IITM,2022,pm25_ug_m3,8760,0,8081,0,0,679,0.0,0.0,0.0,Raw_Data_2022_site_107_pusa_delhi_iitm_1Hr.csv,8ee6359143de6443883adcf91736c6eefe8661c0efa17c699d07432c0a19c169
+site_107,Pusa,IITM,2022,pm10_ug_m3,8760,0,8220,0,0,540,0.0,0.0,0.0,Raw_Data_2022_site_107_pusa_delhi_iitm_1Hr.csv,8ee6359143de6443883adcf91736c6eefe8661c0efa17c699d07432c0a19c169
+site_107,Pusa,IITM,2023,pm25_ug_m3,8760,0,7453,0,0,1307,0.0,0.0,0.0,Raw_Data_2023_site_107_pusa_delhi_iitm_1Hr.csv,7e3a3d083636c6ffe64e97e289e967068d7764e1c8cb339d5285f086dfe49483
+site_107,Pusa,IITM,2023,pm10_ug_m3,8760,0,7686,0,0,1074,0.0,0.0,0.0,Raw_Data_2023_site_107_pusa_delhi_iitm_1Hr.csv,7e3a3d083636c6ffe64e97e289e967068d7764e1c8cb339d5285f086dfe49483
+site_107,Pusa,IITM,2024,pm25_ug_m3,8784,0,8611,0,0,173,0.0,0.0,0.0,Raw_Data_2024_site_107_pusa_delhi_iitm_1Hr.csv,ea23e35c8c1a10c1e327ab782c70cf45c678cefe6739328f1d66e4be63d496c9
+site_107,Pusa,IITM,2024,pm10_ug_m3,8784,0,8649,0,0,135,0.0,0.0,0.0,Raw_Data_2024_site_107_pusa_delhi_iitm_1Hr.csv,ea23e35c8c1a10c1e327ab782c70cf45c678cefe6739328f1d66e4be63d496c9
+site_107,Pusa,IITM,2025,pm25_ug_m3,8760,0,8499,0,0,261,0.0,0.0,0.0,Raw_Data_2025_site_107_pusa_delhi_iitm_1Hr.csv,8722ee36203bd46453e7f8d538c82628e3e01e58ed6209e566f80fdf1c73452a
+site_107,Pusa,IITM,2025,pm10_ug_m3,8760,0,8537,0,0,223,0.0,0.0,0.0,Raw_Data_2025_site_107_pusa_delhi_iitm_1Hr.csv,8722ee36203bd46453e7f8d538c82628e3e01e58ed6209e566f80fdf1c73452a
+site_107,Pusa,IITM,2026,pm25_ug_m3,4344,0,4024,0,0,320,0.0,0.0,0.0,Raw_Data_2026_site_107_pusa_delhi_iitm_1Hr.csv,c8911561ad2d641f32937f3394d4bb6a8ea9ee2c264d04e4eac6d97a82db1611
+site_107,Pusa,IITM,2026,pm10_ug_m3,4344,0,4042,0,0,302,0.0,0.0,0.0,Raw_Data_2026_site_107_pusa_delhi_iitm_1Hr.csv,c8911561ad2d641f32937f3394d4bb6a8ea9ee2c264d04e4eac6d97a82db1611
+site_118,DTU,CPCB,2019,pm25_ug_m3,8760,0,8312,0,0,448,0.0,0.0,0.0,Raw_Data_2019_site_118_dtu_delhi_cpcb_1Hr.csv,91aee04ae7e629390a1360c4ba7b25f948d4836d31cfb3711236393c14af9abf
+site_118,DTU,CPCB,2019,pm10_ug_m3,8760,0,8234,0,0,526,0.0,0.0,0.0,Raw_Data_2019_site_118_dtu_delhi_cpcb_1Hr.csv,91aee04ae7e629390a1360c4ba7b25f948d4836d31cfb3711236393c14af9abf
+site_118,DTU,CPCB,2020,pm25_ug_m3,8784,0,8318,0,0,466,0.0,0.0,0.0,Raw_Data_2020_site_118_dtu_delhi_cpcb_1Hr.csv,002f74145941fe7a670244ed54f72b939bd358f5498622621ba1a48dff138d77
+site_118,DTU,CPCB,2020,pm10_ug_m3,8784,0,8248,0,0,536,0.0,0.0,0.0,Raw_Data_2020_site_118_dtu_delhi_cpcb_1Hr.csv,002f74145941fe7a670244ed54f72b939bd358f5498622621ba1a48dff138d77
+site_118,DTU,CPCB,2021,pm25_ug_m3,8760,0,7576,0,0,1184,0.0,0.0,0.0,Raw_Data_2021_site_118_dtu_delhi_cpcb_1Hr.csv,a9fcfa7c90bb7b6a4c9e69b4796b1fda601b84517acbfe131436057762fbd5f5
+site_118,DTU,CPCB,2021,pm10_ug_m3,8760,0,8312,0,0,448,0.0,0.0,0.0,Raw_Data_2021_site_118_dtu_delhi_cpcb_1Hr.csv,a9fcfa7c90bb7b6a4c9e69b4796b1fda601b84517acbfe131436057762fbd5f5
+site_118,DTU,CPCB,2022,pm25_ug_m3,8760,0,7144,0,0,1616,0.0,0.0,0.0,Raw_Data_2022_site_118_dtu_delhi_cpcb_1Hr.csv,dc10da674da8f813f9933475f647be9bd47e78d573da8a542a45b42a1a8e39f6
+site_118,DTU,CPCB,2022,pm10_ug_m3,8760,0,7851,0,0,909,0.0,0.0,0.0,Raw_Data_2022_site_118_dtu_delhi_cpcb_1Hr.csv,dc10da674da8f813f9933475f647be9bd47e78d573da8a542a45b42a1a8e39f6
+site_118,DTU,CPCB,2023,pm25_ug_m3,8760,0,8054,0,0,706,0.0,0.0,0.0,Raw_Data_2023_site_118_dtu_delhi_cpcb_1Hr.csv,3afb41f14b5ec875e48c8319c415bd69216d45e200df2e06d05c4fad9c344b55
+site_118,DTU,CPCB,2023,pm10_ug_m3,8760,0,8192,0,0,568,0.0,0.0,0.0,Raw_Data_2023_site_118_dtu_delhi_cpcb_1Hr.csv,3afb41f14b5ec875e48c8319c415bd69216d45e200df2e06d05c4fad9c344b55
+site_118,DTU,CPCB,2024,pm25_ug_m3,8784,0,8254,0,0,530,0.0,0.0,0.0,Raw_Data_2024_site_118_dtu_delhi_cpcb_1Hr.csv,5e7c772ff64d73812c8ce25a8b4083e06e552cc5fa2d42685fa93e936ec77f35
+site_118,DTU,CPCB,2024,pm10_ug_m3,8784,0,8309,0,0,475,0.0,0.0,0.0,Raw_Data_2024_site_118_dtu_delhi_cpcb_1Hr.csv,5e7c772ff64d73812c8ce25a8b4083e06e552cc5fa2d42685fa93e936ec77f35
+site_117,ITO,CPCB,2019,pm25_ug_m3,8760,0,8403,0,0,357,0.0,0.0,0.0,Raw_Data_2019_site_117_ito_delhi_cpcb_1Hr.csv,729b0919c82b081c04d1bf42e1a598e2f11ad79d331f952f523f8a485c0073d0
+site_117,ITO,CPCB,2019,pm10_ug_m3,8760,0,8416,0,0,344,0.0,0.0,0.0,Raw_Data_2019_site_117_ito_delhi_cpcb_1Hr.csv,729b0919c82b081c04d1bf42e1a598e2f11ad79d331f952f523f8a485c0073d0
+site_117,ITO,CPCB,2020,pm25_ug_m3,8784,0,7792,0,0,992,0.0,0.0,0.0,Raw_Data_2020_site_117_ito_delhi_cpcb_1Hr.csv,cbeb02951f8c44a1d79faa227acdbd7203f196e90a38e7290fc0bbfa5db0a9e4
+site_117,ITO,CPCB,2020,pm10_ug_m3,8784,0,7528,0,0,1256,0.0,0.0,0.0,Raw_Data_2020_site_117_ito_delhi_cpcb_1Hr.csv,cbeb02951f8c44a1d79faa227acdbd7203f196e90a38e7290fc0bbfa5db0a9e4
+site_117,ITO,CPCB,2021,pm25_ug_m3,8760,0,7499,0,0,1261,0.0,0.0,0.0,Raw_Data_2021_site_117_ito_delhi_cpcb_1Hr.csv,912fa87bed1dbf2e35ce4f4617dc863941a0febeb90f9ee4795b0b85fe1409b2
+site_117,ITO,CPCB,2021,pm10_ug_m3,8760,0,4568,0,0,4192,0.0,0.0,0.0,Raw_Data_2021_site_117_ito_delhi_cpcb_1Hr.csv,912fa87bed1dbf2e35ce4f4617dc863941a0febeb90f9ee4795b0b85fe1409b2
+site_118,DTU,CPCB,2025,pm25_ug_m3,8760,0,8348,0,0,412,0.0,0.0,0.0,Raw_Data_2025_site_118_dtu_delhi_cpcb_1Hr.csv,9bb3dfeb225fed2fe62b1d396f2a235dd5b762b230cd5d7ced469ff6d5c6990d
+site_118,DTU,CPCB,2025,pm10_ug_m3,8760,0,7998,0,0,762,0.0,0.0,0.0,Raw_Data_2025_site_118_dtu_delhi_cpcb_1Hr.csv,9bb3dfeb225fed2fe62b1d396f2a235dd5b762b230cd5d7ced469ff6d5c6990d
+site_118,DTU,CPCB,2026,pm25_ug_m3,4344,0,4318,0,0,26,0.0,0.0,0.0,Raw_Data_2026_site_118_dtu_delhi_cpcb_1Hr.csv,aeb1798379cace377550711bb8fa31839a1acbf4eb1cc74a309d04296fd4613f
+site_118,DTU,CPCB,2026,pm10_ug_m3,4344,0,4099,0,0,245,0.0,0.0,0.0,Raw_Data_2026_site_118_dtu_delhi_cpcb_1Hr.csv,aeb1798379cace377550711bb8fa31839a1acbf4eb1cc74a309d04296fd4613f
+site_117,ITO,CPCB,2022,pm25_ug_m3,8760,0,8454,0,0,306,0.0,0.0,0.0,Raw_Data_2022_site_117_ito_delhi_cpcb_1Hr.csv,b5395e1ea0312345e97c0b479fc8f05a13c24c17779a335105c10df5588824bf
+site_117,ITO,CPCB,2022,pm10_ug_m3,8760,0,8351,0,0,409,0.0,0.0,0.0,Raw_Data_2022_site_117_ito_delhi_cpcb_1Hr.csv,b5395e1ea0312345e97c0b479fc8f05a13c24c17779a335105c10df5588824bf
+site_117,ITO,CPCB,2023,pm25_ug_m3,8760,0,8158,0,0,602,0.0,0.0,0.0,Raw_Data_2023_site_117_ito_delhi_cpcb_1Hr.csv,5493b001c9f23cb4eb88f305ec09c4582b4f04415de0fe2e7cc74463da29ff77
+site_117,ITO,CPCB,2023,pm10_ug_m3,8760,0,8171,0,0,589,0.0,0.0,0.0,Raw_Data_2023_site_117_ito_delhi_cpcb_1Hr.csv,5493b001c9f23cb4eb88f305ec09c4582b4f04415de0fe2e7cc74463da29ff77
+site_117,ITO,CPCB,2024,pm25_ug_m3,8784,0,8345,0,0,439,0.0,0.0,0.0,Raw_Data_2024_site_117_ito_delhi_cpcb_1Hr.csv,ca8b455db7bbf5876cc0423ba5915bc0643e930fe0ed690a43e84fb1262bdfb7
+site_117,ITO,CPCB,2024,pm10_ug_m3,8784,0,8385,0,0,399,0.0,0.0,0.0,Raw_Data_2024_site_117_ito_delhi_cpcb_1Hr.csv,ca8b455db7bbf5876cc0423ba5915bc0643e930fe0ed690a43e84fb1262bdfb7
+site_117,ITO,CPCB,2025,pm25_ug_m3,8760,0,8272,0,0,488,0.0,0.0,0.0,Raw_Data_2025_site_117_ito_delhi_cpcb_1Hr.csv,937024113f1e211941e1fb180c8d0c095e228bf289b12dbca3711089506c88fb
+site_117,ITO,CPCB,2025,pm10_ug_m3,8760,0,8266,0,0,494,0.0,0.0,0.0,Raw_Data_2025_site_117_ito_delhi_cpcb_1Hr.csv,937024113f1e211941e1fb180c8d0c095e228bf289b12dbca3711089506c88fb
+site_117,ITO,CPCB,2026,pm25_ug_m3,4344,0,4173,0,0,171,0.0,0.0,0.0,Raw_Data_2026_site_117_ito_delhi_cpcb_1Hr.csv,dc4c3e96782463e2385f541a3572dc09749fa81250573a4c63ddb57957ca7ab8
+site_117,ITO,CPCB,2026,pm10_ug_m3,4344,0,4167,0,0,177,0.0,0.0,0.0,Raw_Data_2026_site_117_ito_delhi_cpcb_1Hr.csv,dc4c3e96782463e2385f541a3572dc09749fa81250573a4c63ddb57957ca7ab8
+site_113,Shadipur,CPCB,2019,pm25_ug_m3,8760,0,8390,0,0,370,0.0,0.0,0.0,Raw_Data_2019_site_113_shadipur_delhi_cpcb_1Hr.csv,d0e407167647e884b3597ba10bd3c04cd80a86d3b4841ca18aa68866e38c03bd
+site_113,Shadipur,CPCB,2019,pm10_ug_m3,8760,0,0,0,0,8760,,,,Raw_Data_2019_site_113_shadipur_delhi_cpcb_1Hr.csv,d0e407167647e884b3597ba10bd3c04cd80a86d3b4841ca18aa68866e38c03bd
+site_113,Shadipur,CPCB,2020,pm25_ug_m3,8784,0,8535,0,0,249,0.0,0.0,0.0,Raw_Data_2020_site_113_shadipur_delhi_cpcb_1Hr.csv,35d7f937133b7d49f9061e58f0671a8a79c944999fb1fe55996212d9421257b9
+site_113,Shadipur,CPCB,2020,pm10_ug_m3,8784,0,4119,0,0,4665,0.0,0.0,0.0,Raw_Data_2020_site_113_shadipur_delhi_cpcb_1Hr.csv,35d7f937133b7d49f9061e58f0671a8a79c944999fb1fe55996212d9421257b9
+site_113,Shadipur,CPCB,2021,pm25_ug_m3,8760,0,8574,0,0,186,0.0,0.0,0.0,Raw_Data_2021_site_113_shadipur_delhi_cpcb_1Hr.csv,ab3fffeb48b496ff8486fa68fa35c43c9c17d1f19d51ab1e26df3cbbea3fe693
+site_113,Shadipur,CPCB,2021,pm10_ug_m3,8760,0,8496,0,0,264,0.0,0.0,0.0,Raw_Data_2021_site_113_shadipur_delhi_cpcb_1Hr.csv,ab3fffeb48b496ff8486fa68fa35c43c9c17d1f19d51ab1e26df3cbbea3fe693
+site_113,Shadipur,CPCB,2022,pm25_ug_m3,8760,0,8328,0,0,432,0.0,0.0,0.0,Raw_Data_2022_site_113_shadipur_delhi_cpcb_1Hr.csv,2fed5b8057ce1992a0d135f9012d99e24a065f24d425504ab801c567d4f85d12
+site_113,Shadipur,CPCB,2022,pm10_ug_m3,8760,0,8329,0,0,431,0.0,0.0,0.0,Raw_Data_2022_site_113_shadipur_delhi_cpcb_1Hr.csv,2fed5b8057ce1992a0d135f9012d99e24a065f24d425504ab801c567d4f85d12
+site_113,Shadipur,CPCB,2023,pm25_ug_m3,8760,0,8214,0,0,546,0.0,0.0,0.0,Raw_Data_2023_site_113_shadipur_delhi_cpcb_1Hr.csv,a11cf284e9d84ce73d85e18927029bcfb4a8973760cd2148782d3772cff4840e
+site_113,Shadipur,CPCB,2023,pm10_ug_m3,8760,0,7962,0,0,798,0.0,0.0,0.0,Raw_Data_2023_site_113_shadipur_delhi_cpcb_1Hr.csv,a11cf284e9d84ce73d85e18927029bcfb4a8973760cd2148782d3772cff4840e
+site_113,Shadipur,CPCB,2024,pm25_ug_m3,8784,0,8501,0,0,283,0.0,0.0,0.0,Raw_Data_2024_site_113_shadipur_delhi_cpcb_1Hr.csv,402b2bd67259b9905e91a804c8cd1d82fc9f562a7e7be482126d23847ee57042
+site_113,Shadipur,CPCB,2024,pm10_ug_m3,8784,0,8394,0,0,390,0.0,0.0,0.0,Raw_Data_2024_site_113_shadipur_delhi_cpcb_1Hr.csv,402b2bd67259b9905e91a804c8cd1d82fc9f562a7e7be482126d23847ee57042
+site_115,NSIT Dwarka,CPCB,2019,pm25_ug_m3,8760,0,8700,0,0,60,0.0,0.0,0.0,Raw_Data_2019_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,c1baacfc57e2a036d82e9c8664ec9b7e1e63bbc529ff81eaf6cb2370f83b723f
+site_115,NSIT Dwarka,CPCB,2019,pm10_ug_m3,8760,0,0,0,0,8760,,,,Raw_Data_2019_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,c1baacfc57e2a036d82e9c8664ec9b7e1e63bbc529ff81eaf6cb2370f83b723f
+site_115,NSIT Dwarka,CPCB,2020,pm25_ug_m3,8784,0,8607,0,0,177,0.0,0.0,0.0,Raw_Data_2020_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,f8348fdcbde29883b88e0fb6eda05b471a06a812eeb11cd63a5e4c45cac28eae
+site_115,NSIT Dwarka,CPCB,2020,pm10_ug_m3,8784,0,4093,0,0,4691,0.0,0.0,0.0,Raw_Data_2020_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,f8348fdcbde29883b88e0fb6eda05b471a06a812eeb11cd63a5e4c45cac28eae
+site_115,NSIT Dwarka,CPCB,2021,pm25_ug_m3,8760,0,8462,0,0,298,0.0,0.0,0.0,Raw_Data_2021_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,455bcf30c710a59597f29bb663749058c40d78178e78dd044f2b1d32e166223b
+site_115,NSIT Dwarka,CPCB,2021,pm10_ug_m3,8760,0,8462,0,0,298,0.0,0.0,0.0,Raw_Data_2021_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,455bcf30c710a59597f29bb663749058c40d78178e78dd044f2b1d32e166223b
+site_115,NSIT Dwarka,CPCB,2022,pm25_ug_m3,8760,0,8324,0,0,436,0.0,0.0,0.0,Raw_Data_2022_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,246fa56b99681a8e0a964212f13b21069ffec88aa99a8974cc1a8ce7491080cc
+site_115,NSIT Dwarka,CPCB,2022,pm10_ug_m3,8760,0,8175,0,0,585,0.0,0.0,0.0,Raw_Data_2022_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,246fa56b99681a8e0a964212f13b21069ffec88aa99a8974cc1a8ce7491080cc
+site_113,Shadipur,CPCB,2025,pm25_ug_m3,8760,0,8047,0,0,713,0.0,0.0,0.0,Raw_Data_2025_site_113_shadipur_delhi_cpcb_1Hr.csv,1b6c64781369c5087c108a8a27aa5d1063c0017ef09f9fe692fc4e09d05e2cdc
+site_113,Shadipur,CPCB,2025,pm10_ug_m3,8760,0,8187,0,0,573,0.0,0.0,0.0,Raw_Data_2025_site_113_shadipur_delhi_cpcb_1Hr.csv,1b6c64781369c5087c108a8a27aa5d1063c0017ef09f9fe692fc4e09d05e2cdc
+site_113,Shadipur,CPCB,2026,pm25_ug_m3,4344,0,4157,0,0,187,0.0,0.0,0.0,Raw_Data_2026_site_113_shadipur_delhi_cpcb_1Hr.csv,4b19b5ccd6989c54206470bf64987924dcd726aa316ba102c01bad82a3a3b484
+site_113,Shadipur,CPCB,2026,pm10_ug_m3,4344,0,4236,0,0,108,0.0,0.0,0.0,Raw_Data_2026_site_113_shadipur_delhi_cpcb_1Hr.csv,4b19b5ccd6989c54206470bf64987924dcd726aa316ba102c01bad82a3a3b484
+site_115,NSIT Dwarka,CPCB,2023,pm25_ug_m3,8760,0,8320,0,0,440,0.0,0.0,0.0,Raw_Data_2023_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,1bebc4bf54dd1c4cc8a787ed017a1b99cf4cef30db4988cecf102b4e33e475b5
+site_115,NSIT Dwarka,CPCB,2023,pm10_ug_m3,8760,0,8285,0,0,475,0.0,0.0,0.0,Raw_Data_2023_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,1bebc4bf54dd1c4cc8a787ed017a1b99cf4cef30db4988cecf102b4e33e475b5
+site_115,NSIT Dwarka,CPCB,2024,pm25_ug_m3,8784,0,8437,0,0,347,0.0,0.0,0.0,Raw_Data_2024_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,ea3b918624bc30070f28e86974c198c20d56beb10b4d83350dab9fbc287f043d
+site_115,NSIT Dwarka,CPCB,2024,pm10_ug_m3,8784,0,8436,0,0,348,0.0,0.0,0.0,Raw_Data_2024_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,ea3b918624bc30070f28e86974c198c20d56beb10b4d83350dab9fbc287f043d
+site_115,NSIT Dwarka,CPCB,2025,pm25_ug_m3,8760,0,8374,0,0,386,0.0,0.0,0.0,Raw_Data_2025_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,46543f95c3c41c4793aa49d23cb3a36f168eb42bf5598c608c707814b4ec552c
+site_115,NSIT Dwarka,CPCB,2025,pm10_ug_m3,8760,0,8176,0,0,584,0.0,0.0,0.0,Raw_Data_2025_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,46543f95c3c41c4793aa49d23cb3a36f168eb42bf5598c608c707814b4ec552c
+site_115,NSIT Dwarka,CPCB,2026,pm25_ug_m3,4344,0,3924,0,0,420,0.0,0.0,0.0,Raw_Data_2026_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,720f607899e59a57001d7a0349e87a4325a9610784993a5b121f3010d50a403f
+site_115,NSIT Dwarka,CPCB,2026,pm10_ug_m3,4344,0,3984,0,0,360,0.0,0.0,0.0,Raw_Data_2026_site_115_nsit_dwarka_delhi_cpcb_1Hr.csv,720f607899e59a57001d7a0349e87a4325a9610784993a5b121f3010d50a403f
